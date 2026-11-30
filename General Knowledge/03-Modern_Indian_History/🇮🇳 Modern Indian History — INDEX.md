@@ -6,13 +6,13 @@
 
 ## 📊 Overview
 
-| Metric | Value |
-|--------|-------|
-| Total History questions in your papers | 97 |
-| Modern India (1757–1947) | ~75 questions |
-| Ancient & Medieval | ~12 questions |
-| Misc/Geography crossover | ~10 questions |
-| Controllable with byhart study | ~75% |
+| Metric                                 | Value         |
+| -------------------------------------- | ------------- |
+| Total History questions in your papers | 97            |
+| Modern India (1757–1947)               | ~75 questions |
+| Ancient & Medieval                     | ~12 questions |
+| Misc/Geography crossover               | ~10 questions |
+| Controllable with byhart study         | ~75%          |
 
 ---
 
