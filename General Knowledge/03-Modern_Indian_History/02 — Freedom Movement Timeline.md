@@ -5,22 +5,22 @@
 
 ## Questions From Your Papers
 
-| Question | Answer |
-|----------|--------|
-| Rowlatt Act passed | **1919** |
-| Jallianwala Bagh massacre | **13 April 1919** |
-| Non-Cooperation Movement | **September 1920** |
-| Dandi March started | **12 March 1930** |
-| Salt March started from | **Ahmedabad (Sabarmati Ashram)** |
-| Quit India Movement | **8 August 1942** |
-| INA formed | **1943 — Singapore** |
-| Indian Independence Act | **July 1947** |
-| India's Independence | **15 August 1947** |
-| Tagore gave up knighthood because | **Jallianwala Bagh** |
-| Civil Disobedience inspiration | **Thoreau** |
-| Lucknow Pact 1916 — between | **INC + Muslim League** |
-| Simon Commission boycotted because | **No Indian members** |
-| Cripps Mission aimed to | **Offer dominion status after WWII** |
+| Question                           | Answer                               |
+| ---------------------------------- | ------------------------------------ |
+| Rowlatt Act passed                 | **1919**                             |
+| Jallianwala Bagh massacre          | **13 April 1919**                    |
+| Non-Cooperation Movement           | **September 1920**                   |
+| Dandi March started                | **12 March 1930**                    |
+| Salt March started from            | **Ahmedabad (Sabarmati Ashram)**     |
+| Quit India Movement                | **8 August 1942**                    |
+| INA formed                         | **1943 — Singapore**                 |
+| Indian Independence Act            | **July 1947**                        |
+| India's Independence               | **15 August 1947**                   |
+| Tagore gave up knighthood because  | **Jallianwala Bagh**                 |
+| Civil Disobedience inspiration     | **Thoreau**                          |
+| Lucknow Pact 1916 — between        | **INC + Muslim League**              |
+| Simon Commission boycotted because | **No Indian members**                |
+| Cripps Mission aimed to            | **Offer dominion status after WWII** |
 
 ---
 
