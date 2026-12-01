@@ -5,14 +5,14 @@
 ---
 
 ## 1. Brahmo Samaj → [[01 Reform Basics and Brahmo Samaj]]
-| Fact | Answer |
-|---|---|
-| Founded / founder | **1828 · Raja Ram Mohan Roy** |
-| Roy's title for Bose | **'Yugdoot'** (Subhash Chandra Bose) |
-| Roy's institutions | **Atmiya Sabha 1814 → Hindu College 1817 → Vedanta College 1825** |
-| Split of 1866 | **Indian BS = Keshab Chandra Sen · Adi BS = Debendranath Tagore** |
-| Sadharan BS | **1878** (Anand Mohan Bose, Sibnath Shastri, Umesh Chandra Dutt) |
-| Tattvabodhini Sabha | **1839 · Debendranath Tagore** (Bengali magazine) |
+| Fact                 | Answer                                                            |
+| -------------------- | ----------------------------------------------------------------- |
+| Founded / founder    | **1828 · Raja Ram Mohan Roy**                                     |
+| Roy's title for Bose | **'Yugdoot'** (Subhash Chandra Bose)                              |
+| Roy's institutions   | **Atmiya Sabha 1814 → Hindu College 1817 → Vedanta College 1825** |
+| Split of 1866        | **Indian BS = Keshab Chandra Sen · Adi BS = Debendranath Tagore** |
+| Sadharan BS          | **1878** (Anand Mohan Bose, Sibnath Shastri, Umesh Chandra Dutt)  |
+| Tattvabodhini Sabha  | **1839 · Debendranath Tagore** (Bengali magazine)                 |
 
 > ⚠️ Sadharan (1878) came out of the **Indian** Brahmo Samaj.
 
@@ -49,22 +49,22 @@
 - Savitribai Phule = **first woman teacher**; school for lower castes **1848**.
 
 ## 5. Ramakrishna Mission → [[05 Ramakrishna Mission and Vivekananda]]
-| Fact | Answer |
-|---|---|
-| Sequence | **Chicago 1893 → Vedanta Society 1896 → Mission 1897** |
+| Fact        | Answer                                                           |
+| ----------- | ---------------------------------------------------------------- |
+| Sequence    | **Chicago 1893 → Vedanta Society 1896 → Mission 1897**           |
 | Vivekananda | **b. 12 Jan 1863 Calcutta · Narendranath Dutta · d. 4 Jul 1902** |
-| Guru | **Ramakrishna Paramhansa** (Dakshineshwar) |
-| HQ | **Belur Math (Kolkata), Almora** |
-| 12 January | **National Youth Day (since 1984)** |
-| Memorial | **Kanyakumari** |
+| Guru        | **Ramakrishna Paramhansa** (Dakshineshwar)                       |
+| HQ          | **Belur Math (Kolkata), Almora**                                 |
+| 12 January  | **National Youth Day (since 1984)**                              |
+| Memorial    | **Kanyakumari**                                                  |
 
 ## 6. Theosophical Society, Social Conference, Derozio → [[06 Theosophical Society Social Conference and Derozio]]
-| Fact | Answer |
-|---|---|
-| Theosophical Society | **1875, New York · Blavatsky + Olcott · HQ Adyar, Madras** |
-| Indian leader | **Annie Besant** (Central Hindu College 1898, Home Rule 1916) |
-| Indian National Social Conference | **1887, Madras · Ranade, Raghunath Rao** |
-| Derozio | **1809–31 · Young Bengal Movement · Hindu College · died of cholera at 22** |
+| Fact                              | Answer                                                                      |
+| --------------------------------- | --------------------------------------------------------------------------- |
+| Theosophical Society              | **1875, New York · Blavatsky + Olcott · HQ Adyar, Madras**                  |
+| Indian leader                     | **Annie Besant** (Central Hindu College 1898, Home Rule 1916)               |
+| Indian National Social Conference | **1887, Madras · Ranade, Raghunath Rao**                                    |
+| Derozio                           | **1809–31 · Young Bengal Movement · Hindu College · died of cholera at 22** |
 
 ## 7. Other Organisations → [[07 Other Social Reform Organisations]]
 | Organisation | Year | Founder |
