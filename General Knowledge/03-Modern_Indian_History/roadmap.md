@@ -15,13 +15,13 @@ I matched **66 Indian history questions** from your three files to the chapters 
 
 ## 🔴 High (5–9 questions): study first
 
-|Ch|Chapter|Pages|Qs|Asked about|
-|---|---|---|---|---|
-|27|Socio-Religious Reform Movement|89–92|9|Arya Samaj, Dayanand, Vivekananda, Sati abolition|
-|35|Governor, Governor-General and Viceroy|121–124|8|Ripon, Canning, Cornwallis, Jallianwala Viceroy|
-|31|Gandhian Era: First Phase|104–107|5|Rowlatt Act, Non-Cooperation, Ahmedabad strike|
-|33|Gandhian Era: Second Phase|111–115|5|Dandi March, Round Table Conference, 1935 Act|
-|34|Towards Independence|116–120|5|Cripps Mission, INA, Direct Action Day|
+| Ch  | Chapter                                | Pages   | Qs  | Asked about                                       |
+| --- | -------------------------------------- | ------- | --- | ------------------------------------------------- |
+| 27  | Socio-Religious Reform Movement        | 89–92   | 9   | Arya Samaj, Dayanand, Vivekananda, Sati abolition |
+| 35  | Governor, Governor-General and Viceroy | 121–124 | 8   | Ripon, Canning, Cornwallis, Jallianwala Viceroy   |
+| 31  | Gandhian Era: First Phase              | 104–107 | 5   | Rowlatt Act, Non-Cooperation, Ahmedabad strike    |
+| 33  | Gandhian Era: Second Phase             | 111–115 | 5   | Dandi March, Round Table Conference, 1935 Act     |
+| 34  | Towards Independence                   | 116–120 | 5   | Cripps Mission, INA, Direct Action Day            |
 
 ## 🟡 Medium (2–4 questions): study next
 
