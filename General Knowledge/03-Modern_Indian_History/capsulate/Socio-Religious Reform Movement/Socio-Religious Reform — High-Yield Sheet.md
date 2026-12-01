@@ -6,15 +6,15 @@
 
 ## 1. Brahmo Samaj → [[01 Reform Basics and Brahmo Samaj]]
 
-|Question|Answer|
-|---|---|
-|In which year was the Brahmo Samaj established, and who founded it?|**1828 · Raja Ram Mohan Roy**|
-|Who called Raja Ram Mohan Roy 'Yugdoot'?|**Subhash Chandra Bose**|
-|Name the three institutions Roy set up before the Brahmo Samaj, in order.|**Atmiya Sabha (1814) → Hindu College (1817) → Vedanta College (1825)**|
-|Into which two branches did the Brahmo Samaj divide in 1866, and who led each?|**Indian Brahmo Samaj – Keshab Chandra Sen · Adi Brahmo Samaj – Debendranath Tagore**|
-|When was the Sadharan Brahmo Samaj formed, and by whom?|**1878 · Anand Mohan Bose, Sibnath Shastri, Umesh Chandra Dutt**|
-|Which branch did the Sadharan Brahmo Samaj split from?|**The Indian Brahmo Samaj (Keshab's)**|
-|Who founded the Tattvabodhini Sabha, and in which year?|**Debendranath Tagore · 1839**|
+| Question                                                                       | Answer                                                                                |
+| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
+| In which year was the Brahmo Samaj established, and who founded it?            | **1828 · Raja Ram Mohan Roy**                                                         |
+| Who called Raja Ram Mohan Roy 'Yugdoot'?                                       | **Subhash Chandra Bose**                                                              |
+| Name the three institutions Roy set up before the Brahmo Samaj, in order.      | **Atmiya Sabha (1814) → Hindu College (1817) → Vedanta College (1825)**               |
+| Into which two branches did the Brahmo Samaj divide in 1866, and who led each? | **Indian Brahmo Samaj – Keshab Chandra Sen · Adi Brahmo Samaj – Debendranath Tagore** |
+| When was the Sadharan Brahmo Samaj formed, and by whom?                        | **1878 · Anand Mohan Bose, Sibnath Shastri, Umesh Chandra Dutt**                      |
+| Which branch did the Sadharan Brahmo Samaj split from?                         | **The Indian Brahmo Samaj (Keshab's)**                                                |
+| Who founded the Tattvabodhini Sabha, and in which year?                        | **Debendranath Tagore · 1839**                                                        |
 
 ## 2. Roy & Keshab → [[02 Raja Ram Mohan Roy and Keshab Chandra Sen]]
 
