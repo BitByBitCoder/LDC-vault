@@ -162,11 +162,11 @@
 
 ## ⚠️ Biggest Traps
 
-|Question|Right answer|Common mistake|
-|---|---|---|
-|Who founded the Theosophical Society?|**Blavatsky + Olcott**|Annie Besant (she led it later)|
-|Where and when was the Ved Samaj vs Prarthana Samaj?|**Madras 1864 vs Bombay 1867**|Swapping them|
-|Who founded the DAV College vs Gurukul Kangri?|**Hansraj vs Shraddhanand**|Swapping them|
-|Who founded the Prarthana Samaj?|**Atmaram Pandurang**|Ranade (he only joined in 1869)|
-|Who founded Servants of Indian Society, Social Service League, Seva Samiti?|**Gokhale 1905 · N.M. Joshi 1911 · Kunzru 1914**|Mixing years|
-|Who started Bahishkarit Hitkarni Sabha, Self Respect, Harijan Sevak Sangh?|**Ambedkar 1924 · Periyar 1925 · Gandhi 1932**|Mixing founders|
+| Question                                                                    | Right answer                                     | Common mistake                  |
+| --------------------------------------------------------------------------- | ------------------------------------------------ | ------------------------------- |
+| Who founded the Theosophical Society?                                       | **Blavatsky + Olcott**                           | Annie Besant (she led it later) |
+| Where and when was the Ved Samaj vs Prarthana Samaj?                        | **Madras 1864 vs Bombay 1867**                   | Swapping them                   |
+| Who founded the DAV College vs Gurukul Kangri?                              | **Hansraj vs Shraddhanand**                      | Swapping them                   |
+| Who founded the Prarthana Samaj?                                            | **Atmaram Pandurang**                            | Ranade (he only joined in 1869) |
+| Who founded Servants of Indian Society, Social Service League, Seva Samiti? | **Gokhale 1905 · N.M. Joshi 1911 · Kunzru 1914** | Mixing years                    |
+| Who started Bahishkarit Hitkarni Sabha, Self Respect, Harijan Sevak Sangh?  | **Ambedkar 1924 · Periyar 1925 · Gandhi 1932**   | Mixing founders                 |
