@@ -1,139 +1,172 @@
 # Socio-Religious Reform — High-Yield Sheet
-> Source: Textbook Ch 27, pp 89–92 · One page, only what is most likely to be asked.
-> Full notes: [[00 Index]]
+
+> Source: Textbook Ch 27, pp 89–92 · Full questions, only the most likely ones. Full notes: [[00 Index]]
 
 ---
 
 ## 1. Brahmo Samaj → [[01 Reform Basics and Brahmo Samaj]]
-| Fact                 | Answer                                                            |
-| -------------------- | ----------------------------------------------------------------- |
-| Founded / founder    | **1828 · Raja Ram Mohan Roy**                                     |
-| Roy's title for Bose | **'Yugdoot'** (Subhash Chandra Bose)                              |
-| Roy's institutions   | **Atmiya Sabha 1814 → Hindu College 1817 → Vedanta College 1825** |
-| Split of 1866        | **Indian BS = Keshab Chandra Sen · Adi BS = Debendranath Tagore** |
-| Sadharan BS          | **1878** (Anand Mohan Bose, Sibnath Shastri, Umesh Chandra Dutt)  |
-| Tattvabodhini Sabha  | **1839 · Debendranath Tagore** (Bengali magazine)                 |
 
-> ⚠️ Sadharan (1878) came out of the **Indian** Brahmo Samaj.
+|Question|Answer|
+|---|---|
+|In which year was the Brahmo Samaj established, and who founded it?|**1828 · Raja Ram Mohan Roy**|
+|Who called Raja Ram Mohan Roy 'Yugdoot'?|**Subhash Chandra Bose**|
+|Name the three institutions Roy set up before the Brahmo Samaj, in order.|**Atmiya Sabha (1814) → Hindu College (1817) → Vedanta College (1825)**|
+|Into which two branches did the Brahmo Samaj divide in 1866, and who led each?|**Indian Brahmo Samaj – Keshab Chandra Sen · Adi Brahmo Samaj – Debendranath Tagore**|
+|When was the Sadharan Brahmo Samaj formed, and by whom?|**1878 · Anand Mohan Bose, Sibnath Shastri, Umesh Chandra Dutt**|
+|Which branch did the Sadharan Brahmo Samaj split from?|**The Indian Brahmo Samaj (Keshab's)**|
+|Who founded the Tattvabodhini Sabha, and in which year?|**Debendranath Tagore · 1839**|
 
 ## 2. Roy & Keshab → [[02 Raja Ram Mohan Roy and Keshab Chandra Sen]]
-| Fact             | Answer                                                                   |
-| ---------------- | ------------------------------------------------------------------------ |
-| Roy: born / died | **1772 Bengal / 1833 Bristol**                                           |
-| Books            | **Mirat-ul-Akbar, Tuhfat-ul-Muwahhidin, Precepts of Jesus**              |
-| Magazine         | **Samvad Kaumudi**                                                       |
-| Anti-Sati        | **1829 · Regulation XVII · Bentinck signed**                             |
-| Title 'Raja'     | **Akbar II**                                                             |
-| Keshab Sen       | **Tabernacle of New Dispensation 1868 · Indian Reform Association 1870** |
+
+|Question|Answer|
+|---|---|
+|In which year and place was Raja Ram Mohan Roy born?|**1772, Bengal**|
+|Where and when did Roy die?|**Bristol, England · 1833**|
+|Name Roy's three books.|**Mirat-ul-Akbar, Tuhfat-ul-Muwahhidin, Precepts of Jesus**|
+|What was the name of Roy's magazine?|**Samvad Kaumudi**|
+|In which year was Sati banned, which regulation was it, and who signed it?|**1829 · Regulation XVII · William Bentinck**|
+|Which Mughal emperor gave Roy the title 'Raja'?|**Akbar II**|
+|Which two organisations did Keshab Chandra Sen establish, and when?|**Tabernacle of New Dispensation (1868) · Indian Reform Association (1870)**|
 
 ## 3. Arya Samaj & Dayanand → [[03 Arya Samaj and Swami Dayanand]]
-| Fact | Answer |
-|---|---|
-| Founded | **1875, Bombay · HQ Lahore from 1877** |
-| Dayanand | **b. 1824 Gujarat · childhood name Mulshankar · d. 30 Oct 1883 Ajmer** |
-| Slogan / book | **Go back to the Vedas · Satyarth Prakash (1874)** |
-| Movement | **Shuddhi** |
-| DAV College | **1886, Lahore · Lala Hansraj** |
-| Gurukul Kangri | **1902, Haridwar · Swami Shraddhanand** |
-| 1882 | **Cow Protection Committee** |
 
-> ⚠️ Your textbook note says Chirol called Arya Samaj the "Father of Indian Unrest". Chirol's phrase is normally linked to **Tilak**; verify against your textbook page before memorising.
+|Question|Answer|
+|---|---|
+|Where and when was the Arya Samaj founded, and where did its HQ move in 1877?|**Bombay, 1875 · Lahore**|
+|What was Swami Dayanand's childhood name?|**Mulshankar**|
+|Where and when was Dayanand born?|**1824, Gujarat**|
+|When and where did Dayanand die?|**30 October 1883, Ajmer**|
+|What was Dayanand's famous slogan?|**Go back to the Vedas**|
+|Which book did Dayanand write in 1874?|**Satyarth Prakash**|
+|Which movement was propounded by the Arya Samaj to bring people back to Hinduism?|**Shuddhi Movement**|
+|Who founded the DAV College, and where and when?|**Lala Hansraj · Lahore · 1886**|
+|Who founded Gurukul Kangri, and where and when?|**Swami Shraddhanand · Haridwar · 1902**|
+|Which committee was set up in 1882 by the Arya Samaj?|**Cow Protection Committee**|
+
+> ⚠️ Your textbook note says Chirol called the Arya Samaj the "Father of Indian Unrest". That phrase is normally linked to **Tilak**; verify against your textbook page.
 
 ## 4. Prarthana / Ved / Satyashodhak / Seva Sadan → [[04 Prarthana Samaj Ved Samaj Satyashodhak and Seva Sadan]]
-| Organisation | Year · Place | Founder |
-|---|---|---|
-| Ved Samaj | **1864 · Madras** | **K. Shridharalu Naidu** (South India's Brahmo Samaj) |
-| Prarthana Samaj | **1867 · Bombay** | **Atmaram Pandurang** (Ranade joined 1869, "Socrates of India") |
-| Satyashodhak Samaj | **1873 · Maharashtra** | **Jyotirao Phule** (Gulamgiri 1872) |
-| Seva Sadan | **1885** | **B.M. Malabari** |
-- Savitribai Phule = **first woman teacher**; school for lower castes **1848**.
+
+|Question|Answer|
+|---|---|
+|Who founded the Ved Samaj, and where and when?|**K. Shridharalu Naidu · Madras · 1864**|
+|Which organisation is called 'South India's Brahmo Samaj'?|**Ved Samaj**|
+|Who founded the Prarthana Samaj, and where and when?|**Atmaram Pandurang · Bombay · 1867**|
+|Which famous reformer joined the Prarthana Samaj in 1869, and what title did he get?|**M.G. Ranade · 'Socrates of India'**|
+|Who founded the Satyashodhak Samaj, and when?|**Jyotirao Phule · 1873**|
+|Which book did Phule write in 1872?|**Gulamgiri**|
+|Who was the first woman teacher of India?|**Savitribai Phule**|
+|Who founded Seva Sadan, and in which year?|**B.M. Malabari · 1885**|
 
 ## 5. Ramakrishna Mission → [[05 Ramakrishna Mission and Vivekananda]]
-| Fact        | Answer                                                           |
-| ----------- | ---------------------------------------------------------------- |
-| Sequence    | **Chicago 1893 → Vedanta Society 1896 → Mission 1897**           |
-| Vivekananda | **b. 12 Jan 1863 Calcutta · Narendranath Dutta · d. 4 Jul 1902** |
-| Guru        | **Ramakrishna Paramhansa** (Dakshineshwar)                       |
-| HQ          | **Belur Math (Kolkata), Almora**                                 |
-| 12 January  | **National Youth Day (since 1984)**                              |
-| Memorial    | **Kanyakumari**                                                  |
+
+|Question|Answer|
+|---|---|
+|Put in order: Vedanta Society, Ramakrishna Mission, Chicago Conference.|**Chicago (1893) → Vedanta Society (1896) → Ramakrishna Mission (1897)**|
+|What was Swami Vivekananda's real name?|**Narendranath Dutta**|
+|When and where was Vivekananda born?|**12 January 1863, Calcutta**|
+|On which date did Vivekananda die?|**4 July 1902**|
+|Who was Vivekananda's guru?|**Ramakrishna Paramhansa (Dakshineshwar Kali Temple priest)**|
+|Where are the headquarters of the Ramakrishna Mission?|**Belur Math (Kolkata) and Almora**|
+|What is 12 January observed as, and since when?|**National Youth Day · since 1984**|
+|Where is the Vivekananda Rock Memorial?|**Kanyakumari, Tamil Nadu**|
 
 ## 6. Theosophical Society, Social Conference, Derozio → [[06 Theosophical Society Social Conference and Derozio]]
-| Fact                              | Answer                                                                      |
-| --------------------------------- | --------------------------------------------------------------------------- |
-| Theosophical Society              | **1875, New York · Blavatsky + Olcott · HQ Adyar, Madras**                  |
-| Indian leader                     | **Annie Besant** (Central Hindu College 1898, Home Rule 1916)               |
-| Indian National Social Conference | **1887, Madras · Ranade, Raghunath Rao**                                    |
-| Derozio                           | **1809–31 · Young Bengal Movement · Hindu College · died of cholera at 22** |
+
+|Question|Answer|
+|---|---|
+|Where and when was the Theosophical Society founded?|**New York · 1875**|
+|Who founded the Theosophical Society?|**Madam Blavatsky and Colonel Olcott**|
+|Where is the Society's headquarters in India?|**Adyar, Madras**|
+|Who was the main leader of the Society in India?|**Annie Besant**|
+|In which year did Annie Besant start the Central Hindu College, and the Home Rule Movement?|**1898 · 1916**|
+|Where and when was the Indian National Social Conference held, and who founded it?|**Madras · 1887 · M.G. Ranade, Raghunath Rao**|
+|Which movement did Henry Derozio start, and where did he teach?|**Young Bengal Movement · Hindu College**|
+|How did Derozio die?|**Of cholera, at the age of 22 (1809–31)**|
 
 ## 7. Other Organisations → [[07 Other Social Reform Organisations]]
-| Organisation | Year | Founder |
-|---|---|---|
-| Swaminarayan Sect | **1804** | Swami Sajanand (Gujarat) |
-| Dharma Sabha | **1830** | Radhakanta Dev |
-| Paramhansa Mandili | **1849** | Dadoba Pandurang |
-| Radhaswami Sect | **1861** | Tulsi Ram, Agra |
-| Dev Samaj | **1887** | Shivnarayan Agnihotri (Lahore) |
-| Bharat Dharma Mahamandal | **1887** | Pt. Deendayal Sharma |
-| Madras Hindu Social Reforms Assn | **1892** | Veersalingam Pantulu |
-| Servants of Indian Society | **1905** | **G.K. Gokhale** |
-| Social Service League | **1911** | N.M. Joshi |
-| Seva Samiti | **1914** | Hridyanath Kunzru |
 
-> ⚠️ Dharma Sabha is usually described as **opposing the abolition of Sati** (your textbook says it opposed Sati). Verify.
+|Question|Answer|
+|---|---|
+|Who founded the Swaminarayan Sect, and when?|**Swami Sajanand · 1804 (Gujarat)**|
+|Who founded the Dharma Sabha, and when?|**Radhakanta Dev · 1830**|
+|Who founded the Paramhansa Mandili, and when?|**Dadoba Pandurang · 1849**|
+|Who founded the Radhaswami Sect, and when?|**Tulsi Ram (Agra) · 1861**|
+|Who founded the Dev Samaj, and where was its HQ?|**Shivnarayan Agnihotri · Lahore (1887)**|
+|Who founded the Bharat Dharma Mahamandal, and when?|**Pt. Deendayal Sharma · 1887**|
+|Who founded the Madras Hindu Social Reforms Association?|**Veersalingam Pantulu · 1892**|
+|Who founded the Servants of Indian Society, and when?|**Gopal Krishna Gokhale · 1905**|
+|Who founded the Social Service League, and when?|**Narayan Malhar Joshi · 1911**|
+|Who founded the Seva Samiti, and when?|**Hridyanath Kunzru · 1914**|
+
+> ⚠️ Dharma Sabha is usually described as opposing the **abolition** of Sati (your textbook says it opposed Sati). Verify.
 
 ## 8. Muslim Reform → [[08 Muslim Religious Reform Movements]]
-| Movement | Key facts |
+
+|Question|Answer|
 |---|---|
-| Aligarh | **Sir Syed Ahmed Khan · MAO College 1875 → AMU 1920** |
-| Deoband | **1866–67 · Nanautavi + Gangohi · trains religious leaders** |
-| Ahmadiyya | **1889 Punjab · Mirza Gulam Ahmad** |
-| Rahnumai Mazdayasan Sabha | **1851 Bombay · Naoroji, Furdunji, S.S. Bengali** (Parsi) |
+|Who started the Aligarh Movement?|**Sir Syed Ahmed Khan**|
+|What was established in 1875, and what did it become in 1920?|**Muhammadan Anglo-Oriental (MAO) College → Aligarh Muslim University**|
+|Who led the Deoband Movement, and when and where did it start?|**Qasim Nanautavi and Rashid Ahmad Gangohi · 1866–67 · Deoband, Saharanpur**|
+|What was the aim of the Deoband Movement?|**To train religious leaders for Muslim society**|
+|Who led the Ahmadiyya Movement, and where and when?|**Mirza Gulam Ahmad · Punjab · 1889**|
+|Which Parsi reform body was founded in Bombay in 1851, and by whom?|**Rahnumai Mazdayasan Sabha · Dadabhai Naoroji, Naoroji Furdunji, S.S. Bengali**|
 
 ## 9. Major Reformers → [[09 Major Reformers]]
-- **Jambhekar:** Darpan, Digdarshan (Marathi journalism)
-- **Gopal Hari Deshmukh:** Lokhitwadi
-- **Chiplunkar:** Nibandhmala (1874)
-- **Sir William Jones:** Asiatic Society of Bengal (1784)
-- **Satnami Movement:** leather workers
+
+|Question|Answer|
+|---|---|
+|Which two magazines did Balshastri Jambhekar run?|**Darpan and Digdarshan**|
+|Which nickname was given to Gopal Hari Deshmukh?|**Lokhitwadi**|
+|Which magazine did Vishnushastri Chiplunkar start in 1874?|**Nibandhmala**|
+|Who founded the Asiatic Society of Bengal, and when?|**Sir William Jones · 1784**|
+|For whom did the Satnami Movement work?|**Leather workers**|
 
 ## 10. Against Untouchability → [[10 Movements Against Untouchability]]
-| Movement | Founder(s) |
+
+|Question|Answer|
 |---|---|
-| Aravipuram 1888 · SNDP Yogam 1902–03 | **Shri Narayana Guru** |
-| Vaikom Satyagraha 1924 | **T.K. Madhavan, K.P. Kesava Menon, K. Kelappan** |
-| Bahishkarit Hitkarni Sabha 1924 | **B.R. Ambedkar** |
-| Self Respect Movement 1925 | **E.V. Ramasamy Naicker** |
-| Harijan Sevak Sangh 1932 | **Mahatma Gandhi** |
-| Justice Party 1916–17 | **C.N. Mudaliar, T.N. Nair** |
+|Who led the Aravipuram Movement (1888) and founded the SNDP Yogam (1902–03)?|**Shri Narayana Guru**|
+|Who led the Vaikom Satyagraha (1924)?|**T.K. Madhavan, K.P. Kesava Menon, K. Kelappan**|
+|Who founded the Bahishkarit Hitkarni Sabha (1924)?|**B.R. Ambedkar**|
+|Who founded the Self Respect Movement (1925)?|**E.V. Ramasamy Naicker**|
+|Who founded the Harijan Sevak Sangh (1932)?|**Mahatma Gandhi**|
+|Who founded the Justice Party Movement (1916–17)?|**C.N. Mudaliar and T.N. Nair**|
 
 ---
 
-## 🔥 Top 12 Must-Know (if you learn nothing else)
-1. Brahmo Samaj **1828** — Roy
-2. Arya Samaj **1875, Bombay** — Dayanand (Lahore HQ 1877)
-3. Theosophical Society **1875, New York** — Blavatsky + Olcott (Adyar HQ)
-4. Prarthana Samaj **1867, Bombay** — Atmaram Pandurang
-5. Ramakrishna Mission **1897** — Vivekananda
-6. Satyashodhak Samaj **1873** — Phule
-7. Servants of Indian Society **1905** — Gokhale
-8. Anti-Sati **1829** — Bentinck, Reg. XVII
-9. Aligarh MAO **1875** → AMU **1920** — Sir Syed
-10. Brahmo split **1866** — Keshab (Indian) / Debendranath (Adi)
-11. Dayanand's slogan **"Go back to the Vedas"**; real name **Mulshankar**
-12. Vivekananda's real name **Narendranath Dutta**; Chicago **1893**
+## 🔥 Top 12 Must-Know
 
-## 📅 Trio Memory
-| Year | Events |
+|Question|Answer|
 |---|---|
-| **1875** | Arya Samaj · Theosophical Society · MAO College |
-| **1887** | Dev Samaj · Bharat Dharma Mahamandal · Indian National Social Conference |
-| **1924** | Bahishkarit Hitkarni Sabha · Vaikom Satyagraha |
+|Who founded the Brahmo Samaj, and when?|**Roy · 1828**|
+|Who founded the Arya Samaj, and where and when?|**Dayanand · Bombay · 1875**|
+|Who founded the Theosophical Society, and where and when?|**Blavatsky + Olcott · New York · 1875**|
+|Who founded the Prarthana Samaj, and when?|**Atmaram Pandurang · 1867**|
+|Who founded the Ramakrishna Mission, and when?|**Vivekananda · 1897**|
+|Who founded the Satyashodhak Samaj, and when?|**Phule · 1873**|
+|Who founded the Servants of Indian Society, and when?|**Gokhale · 1905**|
+|When was the anti-Sati regulation passed, and by whom?|**1829 · Bentinck (Regulation XVII)**|
+|What did Sir Syed's MAO College (1875) become in 1920?|**Aligarh Muslim University**|
+|Who led the two branches of the Brahmo Samaj after 1866?|**Keshab (Indian) · Debendranath (Adi)**|
+|What was Dayanand's slogan and his childhood name?|**"Go back to the Vedas" · Mulshankar**|
+|What was Vivekananda's real name, and when was Chicago?|**Narendranath Dutta · 1893**|
+
+## 📅 Same-Year Events
+
+|Question|Answer|
+|---|---|
+|Which three events happened in 1875?|**Arya Samaj · Theosophical Society · MAO College**|
+|Which three events happened in 1887?|**Dev Samaj · Bharat Dharma Mahamandal · Indian National Social Conference**|
+|Which two events happened in 1924?|**Bahishkarit Hitkarni Sabha · Vaikom Satyagraha**|
 
 ## ⚠️ Biggest Traps
-> Founder ≠ president: Theosophical = **Blavatsky + Olcott** (Besant led later)
-> Ved Samaj **1864 Madras** vs Prarthana Samaj **1867 Bombay**
-> DAV = **Hansraj**; Gurukul Kangri = **Shraddhanand**
-> Ranade **joined** Prarthana Samaj in 1869 — didn't found it
-> Gokhale **1905** · N.M. Joshi **1911** · Kunzru **1914**
-> Ambedkar **1924** · Periyar **1925** · Gandhi **1932**
+
+|Question|Right answer|Common mistake|
+|---|---|---|
+|Who founded the Theosophical Society?|**Blavatsky + Olcott**|Annie Besant (she led it later)|
+|Where and when was the Ved Samaj vs Prarthana Samaj?|**Madras 1864 vs Bombay 1867**|Swapping them|
+|Who founded the DAV College vs Gurukul Kangri?|**Hansraj vs Shraddhanand**|Swapping them|
+|Who founded the Prarthana Samaj?|**Atmaram Pandurang**|Ranade (he only joined in 1869)|
+|Who founded Servants of Indian Society, Social Service League, Seva Samiti?|**Gokhale 1905 · N.M. Joshi 1911 · Kunzru 1914**|Mixing years|
+|Who started Bahishkarit Hitkarni Sabha, Self Respect, Harijan Sevak Sangh?|**Ambedkar 1924 · Periyar 1925 · Gandhi 1932**|Mixing founders|
