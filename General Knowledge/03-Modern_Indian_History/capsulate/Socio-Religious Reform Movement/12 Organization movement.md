@@ -22,17 +22,17 @@
 
 ## 3. Socio-Religious & Labour Organisations
 
-|**Year**|**Organisation**|**Founder / Leader**|**Key Exam Point**|
-|---|---|---|---|
-|1828|⭐ **Brahmo Samaj**|Raja Ram Mohan Roy|Calcutta|
-|1867|⭐ **Prarthana Samaj**|Atmaram Pandurang|Bombay|
-|1873|⭐ **Satyashodhak Samaj**|Jyotirao Phule|Anti-caste reform|
-|1875|⭐🔥 **Arya Samaj**|Swami Dayanand Saraswati|Bombay · _"Back to the Vedas"_|
-|1875|⭐🔥 **Theosophical Society**|Blavatsky + Olcott|Founded in New York (HQ later Adyar)|
-|1875|⭐ **MAO College (→ AMU 1920)**|Sir Syed Ahmed Khan|Aligarh · core of Aligarh Movement|
-|1897|⭐🔥 **Ramakrishna Mission**|Swami Vivekananda|Belur|
-|1905|⭐🔥 **Servants of India Society**|G.K. Gokhale|Pune|
-|1920|⭐ **AITUC**|Lala Lajpat Rai (1st pres.), N.M. Joshi|Bombay · first all-India trade union|
+| **Year** | **Organisation**                  | **Founder / Leader**                    | **Key Exam Point**                   |
+| -------- | --------------------------------- | --------------------------------------- | ------------------------------------ |
+| 1828     | ⭐ **Brahmo Samaj**                | Raja Ram Mohan Roy                      | Calcutta                             |
+| 1867     | ⭐ **Prarthana Samaj**             | Atmaram Pandurang                       | Bombay                               |
+| 1873     | ⭐ **Satyashodhak Samaj**          | Jyotirao Phule                          | Anti-caste reform                    |
+| 1875     | ⭐🔥 **Arya Samaj**                | Swami Dayanand Saraswati                | Bombay · _"Back to the Vedas"_       |
+| 1875     | ⭐🔥 **Theosophical Society**      | Blavatsky + Olcott                      | Founded in New York (HQ later Adyar) |
+| 1875     | ⭐ **MAO College (→ AMU 1920)**    | Sir Syed Ahmed Khan                     | Aligarh · core of Aligarh Movement   |
+| 1897     | ⭐🔥 **Ramakrishna Mission**       | Swami Vivekananda                       | Belur                                |
+| 1905     | ⭐🔥 **Servants of India Society** | G.K. Gokhale                            | Pune                                 |
+| 1920     | ⭐ **AITUC**                       | Lala Lajpat Rai (1st pres.), N.M. Joshi | Bombay · first all-India trade union |
 
 # Part B: Must-Know Movements & Revolts
 
@@ -51,26 +51,26 @@
 
 ## 2. Peasant & Tribal Revolts
 
-|**Year**|**Movement / Revolt**|**Region**|**Leader / Key Exam Point**|
-|---|---|---|---|
-|1855–56|⭐ **Santhal Revolt**|Bihar / Bengal|**Sidhu & Kanhu**|
-|**1857**|🔥 **Revolt of 1857**|North / Central India|Started Meerut (10 May) · Zafar, Lakshmibai, Nana Sahib, Tantia Tope, Kunwar Singh|
-|1859–60|⭐ **Indigo Revolt**|Bengal|Digambar & Bishnucharan Biswas · _Nil Darpan_|
-|1875|⭐ **Deccan Riots**|Maharashtra|Against Gujarati/Marwari moneylenders|
-|1899–1900|⭐ **Munda Revolt (Ulgulan)**|Ranchi|**Birsa Munda**|
+| **Year**  | **Movement / Revolt**        | **Region**            | **Leader / Key Exam Point**                                                        |
+| --------- | ---------------------------- | --------------------- | ---------------------------------------------------------------------------------- |
+| 1855–56   | ⭐ **Santhal Revolt**         | Bihar / Bengal        | **Sidhu & Kanhu**                                                                  |
+| **1857**  | 🔥 **Revolt of 1857**        | North / Central India | Started Meerut (10 May) · Zafar, Lakshmibai, Nana Sahib, Tantia Tope, Kunwar Singh |
+| 1859–60   | ⭐ **Indigo Revolt**          | Bengal                | Digambar & Bishnucharan Biswas · _Nil Darpan_                                      |
+| 1875      | ⭐ **Deccan Riots**           | Maharashtra           | Against Gujarati/Marwari moneylenders                                              |
+| 1899–1900 | ⭐ **Munda Revolt (Ulgulan)** | Ranchi                | **Birsa Munda**                                                                    |
 
 # Part C: Must-Know Acts, Commissions & Pacts
 
-|**Year**|**Event**|**Key Exam Point**|
-|---|---|---|
-|1854|🔥 **Wood's Dispatch**|Magna Carta of English education → 1857 Universities|
-|1916|🔥 **Lucknow Pact**|INC + Muslim League joint front|
-|1927|🔥 **Simon Commission**|All-white commission (**no Indian members**) → boycotted|
-|1931|🔥 **Second Round Table Conference**|Only RTC attended by Gandhi (after Gandhi–Irwin Pact)|
-|1935|🔥 **Government of India Act**|Provincial autonomy; blueprint for Indian Constitution|
-|1942|🔥 **Cripps Mission**|Offered Dominion Status after WWII|
-|1946|🔥 **Direct Action Day**|16 Aug · called by Muslim League|
-|1947|🔥 **Indian Independence Act**|July · based on Mountbatten Plan|
+| **Year** | **Event**                            | **Key Exam Point**                                       |
+| -------- | ------------------------------------ | -------------------------------------------------------- |
+| 1854     | 🔥 **Wood's Dispatch**               | Magna Carta of English education → 1857 Universities     |
+| 1916     | 🔥 **Lucknow Pact**                  | INC + Muslim League joint front                          |
+| 1927     | 🔥 **Simon Commission**              | All-white commission (**no Indian members**) → boycotted |
+| 1931     | 🔥 **Second Round Table Conference** | Only RTC attended by Gandhi (after Gandhi–Irwin Pact)    |
+| 1935     | 🔥 **Government of India Act**       | Provincial autonomy; blueprint for Indian Constitution   |
+| 1942     | 🔥 **Cripps Mission**                | Offered Dominion Status after WWII                       |
+| 1946     | 🔥 **Direct Action Day**             | 16 Aug · called by Muslim League                         |
+| 1947     | 🔥 **Indian Independence Act**       | July · based on Mountbatten Plan                         |
 
 ## ⚠️ Quick Traps
 
