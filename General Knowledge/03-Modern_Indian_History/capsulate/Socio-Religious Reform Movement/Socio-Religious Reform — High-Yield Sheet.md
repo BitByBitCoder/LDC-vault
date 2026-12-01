@@ -17,14 +17,14 @@
 > ⚠️ Sadharan (1878) came out of the **Indian** Brahmo Samaj.
 
 ## 2. Roy & Keshab → [[02 Raja Ram Mohan Roy and Keshab Chandra Sen]]
-| Fact | Answer |
-|---|---|
-| Roy: born / died | **1772 Bengal / 1833 Bristol** |
-| Books | **Mirat-ul-Akbar, Tuhfat-ul-Muwahhidin, Precepts of Jesus** |
-| Magazine | **Samvad Kaumudi** |
-| Anti-Sati | **1829 · Regulation XVII · Bentinck signed** |
-| Title 'Raja' | **Akbar II** |
-| Keshab Sen | **Tabernacle of New Dispensation 1868 · Indian Reform Association 1870** |
+| Fact             | Answer                                                                   |
+| ---------------- | ------------------------------------------------------------------------ |
+| Roy: born / died | **1772 Bengal / 1833 Bristol**                                           |
+| Books            | **Mirat-ul-Akbar, Tuhfat-ul-Muwahhidin, Precepts of Jesus**              |
+| Magazine         | **Samvad Kaumudi**                                                       |
+| Anti-Sati        | **1829 · Regulation XVII · Bentinck signed**                             |
+| Title 'Raja'     | **Akbar II**                                                             |
+| Keshab Sen       | **Tabernacle of New Dispensation 1868 · Indian Reform Association 1870** |
 
 ## 3. Arya Samaj & Dayanand → [[03 Arya Samaj and Swami Dayanand]]
 | Fact | Answer |
