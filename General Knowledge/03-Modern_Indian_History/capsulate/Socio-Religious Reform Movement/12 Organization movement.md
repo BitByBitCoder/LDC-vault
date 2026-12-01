@@ -1,5 +1,4 @@
 
-# Part A: Must-Know Organisations
 
 ## 1. Political Parties & Leagues
 
