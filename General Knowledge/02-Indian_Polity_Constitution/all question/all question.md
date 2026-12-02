@@ -348,15 +348,15 @@ These are not all strictly constitutional questions, but they are useful for you
 
 Based on the questions in this paper, I recommend studying in this order:
 
-|Priority|Topic|Questions|
-|---|---|---|
-|1|Fundamental Rights and Duties|2|
-|2|Parliament and State Legislature|2|
-|3|Constitutional Amendments|1|
-|4|Citizenship|1|
-|5|Federalism and Constitutional Structure|2|
-|6|Minorities|1|
-|7|Elections and Electoral Administration|1 related|
+| Priority | Topic                                   | Questions |
+| -------- | --------------------------------------- | --------- |
+| 1        | Fundamental Rights and Duties           | 2         |
+| 2        | Parliament and State Legislature        | 2         |
+| 3        | Constitutional Amendments               | 1         |
+| 4        | Citizenship                             | 1         |
+| 5        | Federalism and Constitutional Structure | 2         |
+| 6        | Minorities                              | 1         |
+| 7        | Elections and Electoral Administration  | 1 related |
 
 **Important:** The paper has no direct questions on the President, Prime Minister, Supreme Court, High Courts, DPSP, Panchayati Raj or the constitutional schedules. That does not mean you should skip them; they remain important LDC preparation topics.
 
