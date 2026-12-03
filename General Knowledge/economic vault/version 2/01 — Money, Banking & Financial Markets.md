@@ -46,14 +46,14 @@
 
 ## Key Facts
 
-| Fact | Detail |
-|------|--------|
-| Repo rate | RBI **lends** to banks (short-term, against securities) |
-| Reverse repo | RBI **borrows** from banks. Do not mix up |
-| RBI sells securities | Money **leaves** banks → liquidity falls |
-| RBI buys securities | Liquidity rises |
-| Monetary policy | RBI. Fiscal policy: Ministry of Finance |
-| Inflation target measure | CPI (not WPI) |
+|**Fact**|**Detail**|**Explanation**|
+|---|---|---|
+|Repo rate|RBI **lends** to banks (short-term, against securities)|RBI-in commercial bank-te pawisa a puktirna pung (interest rate) a ni.|
+|Reverse repo|RBI **borrows** from banks. Do not mix up|Commercial bank-te pawisa RBI-in a puk letna pung a ni.|
+|RBI sells securities|Money **leaves** banks → liquidity falls|RBI-in securities a hralh chuan bank-ten an lei a, market-a pawisa leng a tlem phah thin.|
+|RBI buys securities|Liquidity rises|RBI-in securities a lei let chuan bank-ah pawisa a lut a, market-a pawisa leng a tam phah thin.|
+|Monetary policy|RBI. Fiscal policy: Ministry of Finance|Pawisa leh credit kalphung (Monetary) chu RBI enkawl a ni a, sawrkar sum lak luh leh hman (Fiscal) chu Finance Ministry enkawl a ni.|
+|Inflation target measure|CPI (not WPI)|India rama thil man sang (inflation) tehna atan mipui dawr kai man (CPI) hman a ni.|
 
 ---
 
