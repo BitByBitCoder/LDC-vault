@@ -33,14 +33,14 @@
 
 ### Money and Markets
 
-|**Question**|**Answer**|**Explanation**|
-|---|---|---|
-|Fiat money gets its value mainly from|**Government authority and public trust**|Rangkachak emaw thil hlu dang emaw behchhan nei lo, sawrkar thuneihna leh mipui rinna avang chauha hlutna nei pawisa (entirnan, pawisa note) hi a ni.|
-|Gresham's Law|**Bad money drives out good money**|Pawisa hlutna hniam zawk (chhe zawk) leh hlu zawk an hman kawp reng chuan, mipuiin pawisa hlu zawk chu an khawl khawm (dahtha) a, pawisa chhe zawk chu thil leina atan an hmang chhuak thin tih sawina dan a ni.|
-|Regulator to prevent scams in the capital market|**SEBI**|Securities and Exchange Board of India (SEBI) hi India rama share market leh capital market enkawltu leh dik lo taka thil tih (scam) vengtu ber a ni.|
-|World's largest derivatives exchange, 2022|**National Stock Exchange of India**|Kum 2022 khan khawvela derivatives (contract/futures/options) inleina hmun lian ber leh tam berna chu India rama National Stock Exchange (NSE) hi a ni.|
-|First country to make Bitcoin legal tender|**El Salvador**|Khawvela ram zinga cryptocurrency (Bitcoin) chu sawrkar pawisa dik tak (legal tender) atana pawm hmasa bertu ram chu kum 2021 khan El Salvador a ni.|
-|First "cashless" country (as papers word it)|**Sweden** ⚠️|Pawisa fai (cash) hmang tlem ber leh digital payment (card leh app) hmang nasa ber a nih avangin Sweden hi khawvela 'cashless' ram hmasa ber anga sawi thin a ni (kum 2013 khan pawisa note siam chhuak hmasa ber a lo ni tawh bawk).|
+| **Question**                                     | **Answer**                                | **Explanation**                                                                                                                                                                                                  |
+| ------------------------------------------------ | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Fiat money gets its value mainly from            | **Government authority and public trust** | Rangkachak emaw thil hlu dang emaw behchhan nei lo, sawrkar thuneihna leh mipui rinna avang chauha hlutna nei pawisa (entirnan, pawisa note) hi a ni.                                                            |
+| Gresham's Law                                    | **Bad money drives out good money**       | Pawisa hlutna hniam zawk (chhe zawk) leh hlu zawk an hman kawp reng chuan, mipuiin pawisa hlu zawk chu an khawl khawm (dahtha) a, pawisa chhe zawk chu thil leina atan an hmang chhuak thin tih sawina dan a ni. |
+| Regulator to prevent scams in the capital market | **SEBI**                                  | Securities and Exchange Board of India (SEBI) hi India rama share market leh capital market enkawltu leh dik lo taka thil tih (scam) vengtu ber a ni.                                                            |
+| World's largest derivatives exchange, 2022       | **National Stock Exchange of India**      | Kum 2022 khan khawvela derivatives (contract/futures/options) inleina hmun lian ber leh tam berna chu India rama National Stock Exchange (NSE) hi a ni.                                                          |
+| First country to make Bitcoin legal tender       | **El Salvador**                           | Khawvela ram zinga cryptocurrency (Bitcoin) chu sawrkar pawisa dik tak (legal tender) atana pawm hmasa bertu ram chu kum 2021 khan El Salvador a ni.                                                             |
+| First "cashless" country (as papers word it)     | **Sweden** ⚠️                             | Pawisa fai (cash) hmang tlem ber leh digital payment (card leh app) hmang nasa ber a nih avangin Sweden hi khawvela 'cashless'                                                                                   |
 
 ---
 
