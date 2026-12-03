@@ -24,12 +24,12 @@
 
 ### Banking Terms and Institutions
 
-| Question | Answer | Src |
-|----------|--------|-----|
-| NPA stands for | **Non-Performing Asset** | M26 Q28 |
-| Meaning of green banking | **Financing environment-friendly projects** | L26 Q14 |
-| ICICI is the name of a | **Financial institution** | A23 D9 |
-| World's first AI-powered bank, Ryt Bank, launched by | **Malaysia** ⚠️ | L26 Q36 |
+| Question                                             | Answer                                      | Src     |
+| ---------------------------------------------------- | ------------------------------------------- | ------- |
+| NPA stands for                                       | **Non-Performing Asset**                    | M26 Q28 |
+| Meaning of green banking                             | **Financing environment-friendly projects** | L26 Q14 |
+| ICICI is the name of a                               | **Financial institution**                   | A23 D9  |
+| World's first AI-powered bank, Ryt Bank, launched by | **Malaysia** ⚠️                             | L26 Q36 |
 
 ### Money and Markets
 
