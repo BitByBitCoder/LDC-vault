@@ -24,23 +24,23 @@
 
 ### Banking Terms and Institutions
 
-| Question                                             | Answer                                      | Src     |
-| ---------------------------------------------------- | ------------------------------------------- | ------- |
-| NPA stands for                                       | **Non-Performing Asset**                    | M26 Q28 |
-| Meaning of green banking                             | **Financing environment-friendly projects** | L26 Q14 |
-| ICICI is the name of a                               | **Financial institution**                   | A23 D9  |
-| World's first AI-powered bank, Ryt Bank, launched by | **Malaysia** ⚠️                             | L26 Q36 |
+|**Question**|**Answer**|**Explanation**|
+|---|---|---|
+|NPA stands for|**Non-Performing Asset**|Puk (loan) pek chhuah tawh, ni 90 aia tam pung leh a pung rulhna (interest emaw principal) pek loha a tang rei tawh, bank tan sum lak luhna hnar ni tawh lo hi a ni.|
+|Meaning of green banking|**Financing environment-friendly projects**|Environment (boruak leh khawvel) tichhe lo zawnga hmalakna leh project-te (entirnan, renewable energy) sum lama tawiawm leh enkawlna hi a ni.|
+|ICICI is the name of a|**Financial institution**|India rama sum leh pai enkawlna leh banking lam hna thawktu lian tak (private sector bank leh financial services petu) a ni.|
+|World's first AI-powered bank, Ryt Bank, launched by|**Malaysia** ⚠️|Khawvela AI hmang hmasa ber digital bank Ryt Bank hi Malaysia rama YTL Digital Capital leh Sea Limited tangkawpin an din a ni.|
 
 ### Money and Markets
 
-| Question | Answer | Src |
-|----------|--------|-----|
-| Fiat money gets its value mainly from | **Government authority and public trust** | ST26 Q31 |
-| Gresham's Law | **Bad money drives out good money** | PH26 Q36 |
-| Regulator to prevent scams in the capital market | **SEBI** | M26 Q29 |
-| World's largest derivatives exchange, 2022 | **National Stock Exchange of India** | H23-B Q28 |
-| First country to make Bitcoin legal tender | **El Salvador** | SW23 Q17 |
-| First "cashless" country (as papers word it) | **Sweden** ⚠️ | L26 Q42, R26 Q10 |
+|**Question**|**Answer**|**Explanation**|
+|---|---|---|
+|Fiat money gets its value mainly from|**Government authority and public trust**|Rangkachak emaw thil hlu dang emaw behchhan nei lo, sawrkar thuneihna leh mipui rinna avang chauha hlutna nei pawisa (entirnan, pawisa note) hi a ni.|
+|Gresham's Law|**Bad money drives out good money**|Pawisa hlutna hniam zawk (chhe zawk) leh hlu zawk an hman kawp reng chuan, mipuiin pawisa hlu zawk chu an khawl khawm (dahtha) a, pawisa chhe zawk chu thil leina atan an hmang chhuak thin tih sawina dan a ni.|
+|Regulator to prevent scams in the capital market|**SEBI**|Securities and Exchange Board of India (SEBI) hi India rama share market leh capital market enkawltu leh dik lo taka thil tih (scam) vengtu ber a ni.|
+|World's largest derivatives exchange, 2022|**National Stock Exchange of India**|Kum 2022 khan khawvela derivatives (contract/futures/options) inleina hmun lian ber leh tam berna chu India rama National Stock Exchange (NSE) hi a ni.|
+|First country to make Bitcoin legal tender|**El Salvador**|Khawvela ram zinga cryptocurrency (Bitcoin) chu sawrkar pawisa dik tak (legal tender) atana pawm hmasa bertu ram chu kum 2021 khan El Salvador a ni.|
+|First "cashless" country (as papers word it)|**Sweden** ⚠️|Pawisa fai (cash) hmang tlem ber leh digital payment (card leh app) hmang nasa ber a nih avangin Sweden hi khawvela 'cashless' ram hmasa ber anga sawi thin a ni (kum 2013 khan pawisa note siam chhuak hmasa ber a lo ni tawh bawk).|
 
 ---
 
