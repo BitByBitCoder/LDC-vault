@@ -18,23 +18,23 @@
 
 ### Taxes and GST
 
-| Question | Answer | Src |
-|----------|--------|-----|
-| Which is NOT an indirect tax? | **Income tax** | T26 Q36 |
-| Tax on import and export of commodities | **Customs duties** | P25 Q8 |
-| Customs duty is an instrument of | **Fiscal policy** | H23-B Q63 |
-| Who formulates fiscal policy? | **Ministry of Finance** | H23-B Q64 |
-| Full form of GST | **Goods and Services Tax** | C24 Q21 |
-| GST started in India in | **2017** | H23-A Q37 |
+| Question                                | Answer                     |
+| --------------------------------------- | -------------------------- |
+| Which is NOT an indirect tax?           | **Income tax**             |
+| Tax on import and export of commodities | **Customs duties**         |
+| Customs duty is an instrument of        | **Fiscal policy**          |
+| Who formulates fiscal policy?           | **Ministry of Finance**    |
+| Full form of GST                        | **Goods and Services Tax** |
+| GST started in India in                 | **2017**                   |
 
 ### Fiscal Limits and Finance Commission
 
-| Question | Answer | Src |
-|----------|--------|-----|
-| FRBM limit on a state's fiscal deficit (% of GSDP) | **3.0%** | PH26 Q35 |
-| Article under which Finance Commission is constituted | **Article 280** | PH26 Q21 |
-| Body constituted under Article 280(1) | **Finance Commission** | IW26 Q12 |
-| Body that recommends Union–State sharing of tax revenue | **Finance Commission** | GA26 Q26 |
+| Question                                                | Answer                 |
+| ------------------------------------------------------- | ---------------------- |
+| FRBM limit on a state's fiscal deficit (% of GSDP)      | **3.0%**               |
+| Article under which Finance Commission is constituted   | **Article 280**        |
+| Body constituted under Article 280(1)                   | **Finance Commission** |
+| Body that recommends Union–State sharing of tax revenue | **Finance Commission** |
 
 ---
 
