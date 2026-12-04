@@ -46,6 +46,84 @@
 
 
 
+
+## Second Imp timeline
+
+### 1. British Expansion & Early Reforms (1498–1856)
+
+|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
+|---|---|---|
+|**1498**|Portuguese arrive first (Vasco da Gama)|European zinga India thleng hmasa ber; Calicut-ah a lut.|
+|**1717**|Farrukhsiyar's duty-free trade farman|EIC sumdawnna 'Magna Carta'; chhiah chawi loa sumdawn phalna.|
+|**1757**|Battle of Plassey (Clive)|Siraj-ud-Daulah hneh a ni; British thuneihna inṭanna bulpui.|
+|**1764**|Battle of Buxar|Bengal, Awadh leh Mughal lalṭangrual hneh an ni; Diwani (chhiah khawn) dikna an nei.|
+|**1773**|Regulating Act (Warren Hastings)|EIC enkawlna dan hmasa ber; Hastings-a Bengal Governor-General hmasa ber a ni.|
+|**1793**|Permanent Settlement of Bengal (Cornwallis)|Zamindari system; chhiah (land revenue) kumhlun atana bithliah.|
+|**1799**|Tipu Sultan defeated (Wellesley)|Fourth Mysore War-ah Tipu Sultan a thi; Mysore British kutah a lut.|
+|**1828**|Brahmo Samaj (Raja Ram Mohan Roy)|Sakhaw siamṭhatna pawl; pathian pakhat biak leh sualna do.|
+|**1829**|Sati abolished, Regulation XVII (Bentinck)|Raja Ram Mohan Roy thawhrimna avangin Sati dan hmanga khap a ni.|
+|**1833**|Bentinck becomes first GG of India|Charter Act 1833 hmangin Bengal GG chu India GG-ah thlak a ni.|
+|**1854**|Wood's Dispatch|'Magna Carta of English Education'; zirna kalphung thar duan chhuahna.|
+|**1856**|Widow Remarriage Act (Vidyasagar)|Hmeithai pasal neih leh phalna dan (Dalhousie duan, Canning nemngheh).|
+
+### 2. Revolt of 1857 & Early Nationalism (1857–1904)
+
+|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
+|---|---|---|
+|**10 May 1857**|Revolt begins at Meerut (Canning)|1857 Indona (First War of Independence) inṭan ni tak (Mangal Pandey - Barrackpore).|
+|**1858**|Queen's Proclamation; GoI Act; Canning 1st Viceroy|EIC thuneihna tawpin British Lalin India a awp ṭan; Viceroy hmasa ber.|
+|**1863**|Satyendranath Tagore, first Indian in ICS|Indian mi ICS exam tling hmasa ber (Rabindranath Tagore-a u).|
+|**1875**|Arya Samaj, Bombay (Dayanand Saraswati)|"Vedas-ah kir leh ang u" (Go back to the Vedas) tih thupui hmangin din a ni.|
+|**1878**|Vernacular Press Act (Lytton)|Tualchhung chanchinbu zalenna rahbehna dan.|
+|**1882**|Local Self Government Resolution (Ripon)|'Father of Local Self-Government'; tualchhung inrelbawlna bulṭantu.|
+|**1885**|INC founded, Bombay; W.C. Bonnerjee 1st President|A.O. Hume-a din; Gokuldas Tejpal Sanskrit College-ah inkhawm hmasa ber neih a ni.|
+|**1897**|Ramakrishna Mission (Vivekananda)|A zirtirtu hming chawia mirethei ṭanpui pawl din.|
+
+### 3. National Movement & Gandhian Era (1905–1929)
+
+|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
+|---|---|---|
+|**1905**|Partition of Bengal (Curzon); Swadeshi begins|Bengal ṭhen darh a ni; British bungrua hnawlna (Boycott/Swadeshi) a chhuak.|
+|**1906**|Muslim League, Dhaka|Aga Khan leh Nawab Salimullah-te hoa Muslim pawl din.|
+|**1907**|Surat Split|INC chu Moderates (thuhnuairawlh) leh Extremists (chak zawka che)-ah an keh darh.|
+|**1909**|Morley-Minto Reforms|Muslim-te tan inthlanna hran (Separate Electorate) pek an ni.|
+|**1911**|Partition annulled; capital to Delhi announced|Bengal ṭhen darh sut leh a ni; khawpui Calcutta aṭangin Delhi-ah sawn.|
+|**1916**|Home Rule Leagues (Tilak & Besant)|Mahnia inrelbawlna (Self-government) phuta beihpui thlakna.|
+|**1916**|Lucknow Pact|INC leh Muslim League an inrem a, INC chhungkua an inpumkhat leh.|
+|**1917**|Champaran Satyagraha|Gandhi-a'n India-a Satyagraha a neih hmasak ber (Tinkathia system do).|
+|**1918**|Ahmedabad Mill Strike & Kheda Satyagraha|Ahmedabad-ah Gandhi-a'n chaw nghei (hunger strike) hmasa ber a nei.|
+|**1919**|Rowlatt Act & GoI Act (Montagu-Chelmsford)|'Black Act' (thubuai nei loa man theihna) leh Province-a 'Dyarchy' hman ṭanna.|
+|**13 Apr 1919**|Jallianwala Bagh Massacre|Amritsar-ah General Dyer-a'n mipui pawisawi lo a kahhlum tir ṭeuh.|
+|**1920**|Non-Cooperation Movement (Calcutta & Nagpur)|Gandhi-a kaihhruaina hnuaia British thawhpui duh lohna beihpui.|
+|**1922**|Chauri Chaura; Non-Cooperation ends|Gorakhpur-ah mipuiin Police station an hal a, Gandhi-a'n beihpui a titawp.|
+|**1923**|Swaraj Party (C.R. Das, Motilal Nehru)|Legislative Council chhung aṭanga British do rawt pawl.|
+|**1927–28**|Simon Commission appointed & arrives|'All-White Commission' (Indian tel lo); "Simon Go Back" tia dodal a ni.|
+|**1928**|Nehru Report|Motilal Nehru kaihhruaina hnuaia Indian-ten Danpui an duan hmasak ber.|
+|**Dec 1929**|Purna Swaraj resolution, Lahore|Jawaharlal Nehru kaihhruaina hnuaiah Zalenna famkim puanchhuah a ni.|
+
+### 4. Towards Independence & Constitution (1930–1950)
+
+|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
+|---|---|---|
+|**26 Jan 1930**|Purna Swaraj Day|Zalenna ni (Independence Day) hmasa ber anga hman a ni.|
+|**12 Mar – 6 Apr 1930**|Dandi March (Salt Satyagraha)|Sabarmati aṭanga Dandi thleng kea kalin chi an chhum a, CDM a inṭan.|
+|**Mar 1931**|Gandhi-Irwin Pact|Gandhi-a'n CDM a titawp lailawk a, 2nd RTC-a tel a remti.|
+|**Sept–Dec 1931**|Second Round Table Conference|London-a RTC neihah INC aiawha Mahatma Gandhi a tel awmchhun.|
+|**1932**|Communal Award and Poona Pact|Hnam hnuaihnung (Depressed Classes) seat chungchanga Gandhi leh Ambedkar inremna.|
+|**1935**|GoI Act: provincial autonomy|State (Province)-ah mahnia inrelbawlna pek a ni; Indian Danpui innghahna bulpui.|
+|**Mar 1942**|Cripps Mission|Indopui II-naa India puihna zawnga lo kal; Gandhi-a'n "post-dated cheque" a ti.|
+|**Aug 1942**|Quit India Movement; "Do or Die"|Bombay-ah "India chhuahsan rawh u" tih beihpui thlak a ni.|
+|**1943**|INA revived by Subhas Chandra Bose, Singapore|Netaji-a'n Azad Hind Fauj a din thar leh a, "Delhi Chalo" a ti.|
+|**1946**|Cabinet Mission|India ram ṭhen darh loa Danpui siamtu tur (Constituent Assembly) din rawtna.|
+|**16 Aug 1946**|Direct Action Day|Muslim League-in Pakistan an phutna avanga tualchhung buaina rapthlak chhuah ni.|
+|**9 Dec 1946**|First meeting of Constituent Assembly|Sachchidananda Sinha chu President lailawk (interim) a ni.|
+|**13 Dec 1946**|Objectives Resolution moved (Nehru)|Danpui thiltum bulpui (hnuhnunga Preamble lo ni ta) pharh a ni.|
+|**3 Jun 1947**|Mountbatten Plan|India leh Pakistan-a ram ṭhen darh dan tur ruahmanna.|
+|**18 Jul 1947**|Indian Independence Act gets royal assent|British Lal in India zalenna dan hming a ziah hnan ni.|
+|**15 Aug 1947**|Independence / Dominion Status|India-in zalenna a hmu a, Pakistan nen ram hran an ni.|
+|**29 Aug 1947**|Drafting Committee set up (Ambedkar)|Dr. B.R. Ambedkar kaihhruaina hnuaiah Danpui ziaktu pawl din a ni.|
+|**26 Nov 1949**|Constitution adopted|Danpui siam zawh leh pawm ni (Constitution Day).|
+|**26 Jan 1950**|Constitution in force; Republic|India chu Republic ram (mipui sorkar) a lo ni ta.|
 ## All Timeline
 ### 1. Europeans and British Expansion (1498–1856)
 
