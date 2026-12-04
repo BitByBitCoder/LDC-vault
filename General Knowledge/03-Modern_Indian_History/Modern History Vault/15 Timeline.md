@@ -5,43 +5,72 @@
   
 ## 16 — Important Dates Only
 
-| Date / Year   | Event                                                       |
-| ------------- | ----------------------------------------------------------- |
-| 1498          | Portuguese arrive first (Vasco da Gama, Calicut)            |
-| 1510          | Albuquerque abolishes Sati in Goa                           |
-| 1717          | Farrukhsiyar's duty-free trade farman to EIC                |
-| 1792          | Treaty of Seringapatnam (Cornwallis)                        |
-| 1793          | Permanent Settlement of Bengal (Cornwallis)                 |
-| 1818          | Fort Gloster, Calcutta: earliest cotton mill attempt        |
-| 1829          | Sati abolished, Regulation XVII (Bentinck)                  |
-| 1854          | Wood's Dispatch                                             |
-| 1854          | First successful modern cotton mill, Bombay (Cawasji Davar) |
-| 10 May 1857   | Revolt begins at Meerut (Canning)                           |
-| 1858          | Queen's Proclamation; GoI Act; Canning first Viceroy        |
-| 1863          | Satyendranath Tagore, first Indian in ICS                   |
-| 1875          | Arya Samaj, Bombay (Dayanand)                               |
-| 1882          | Local Self Government Resolution (Ripon)                    |
-| 1885          | INC founded, Bombay; W.C. Bonnerjee first President         |
-| 1897          | Ramakrishna Mission (Vivekananda)                           |
-| 1905          | Partition of Bengal (Curzon); Swadeshi begins               |
-| 1905          | Servants of India Society (Gokhale)                         |
-| 1906          | Muslim League, Dhaka                                        |
-| 1911          | Partition annulled; capital to Delhi announced              |
-| 1916          | Lucknow Pact                                                |
-| 1916          | "Swaraj is my birthright" (Tilak, Home Rule era)            |
-| 1918          | Ahmedabad Mill Strike (first hunger strike)                 |
-| 1919          | Rowlatt Act and Satyagraha                                  |
-| 13 Apr 1919   | Jallianwala Bagh Massacre                                   |
-| Sept 1920     | Special Congress session, Calcutta: Non-Cooperation         |
-| 1927          | Simon Commission appointed                                  |
-| 12 Mar 1930   | Dandi March begins, Sabarmati                               |
-| Sept–Dec 1931 | Second Round Table Conference                               |
-| 1935          | GoI Act: provincial autonomy                                |
-| 1943          | INA revived by Bose, Singapore                              |
-| 16 Aug 1946   | Direct Action Day                                           |
-| 18 Jul 1947   | Indian Independence Act gets royal assent                   |
-| 15 Aug 1947   | Independence / Dominion Status                              |
-| 26 Nov 1949   | Constitution adopted                                        |
+# 16 — Important Dates Only (Categorized)
+
+## 1. European Arrival & British Expansion (1498–1793)
+
+|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
+|---|---|---|
+|1498|Portuguese arrive first (Vasco da Gama, Calicut)|European zinga India thleng hmasa ber; Calicut-ah Zamorin-a'n a lo lawm.|
+|1510|Albuquerque abolishes Sati in Goa|Goa an la a, Sati (pasal thi ruala nupui hal ve) a titawp hmasa ber.|
+|1717|Farrukhsiyar's duty-free trade farman to EIC|EIC sumdawnna 'Magna Carta'; chhiah chawi loa sumdawn phalna.|
+|1792|Treaty of Seringapatnam (Cornwallis)|Tipu Sultan-a'n a ram zatve a chan a, indona man a chawi.|
+|1793|Permanent Settlement of Bengal (Cornwallis)|Zamindari system; chhiah (land revenue) kumhlun atana bithliah.|
+
+## 2. Social Reforms, Education & Economy (1818–1897)
+
+|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
+|---|---|---|
+|1818|Fort Gloster, Calcutta: earliest cotton mill attempt|India rama la dehchhuahna khawl bun tumna hmasa ber (a hlawhtling lo).|
+|1829|Sati abolished, Regulation XVII (Bentinck)|Raja Ram Mohan Roy thawhrimna avangin Sati dan hmanga khap a ni.|
+|1854|Wood's Dispatch|'Magna Carta of English Education'; zirna kalphung thar duan chhuahna.|
+|1854|First successful modern cotton mill, Bombay (Cawasji Davar)|India rama la dehchhuahna khawl hlawhtling hmasa ber.|
+|1875|Arya Samaj, Bombay (Dayanand)|"Vedas-ah kir leh ang u" (Go back to the Vedas) tih thupui hmangin din a ni.|
+|1897|Ramakrishna Mission (Vivekananda)|A zirtirtu Ramakrishna Paramahamsa hming chawia mirethei ṭanpui pawl din.|
+
+## 3. 1857 Revolt & Administrative Milestones (1857–1885)
+
+|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
+|---|---|---|
+|10 May 1857|Revolt begins at Meerut (Canning)|1857 Indona (First War of Independence) inṭan ni tak.|
+|1858|Queen's Proclamation; GoI Act; Canning first Viceroy|EIC thuneihna tawpin British Lalin India a awp ṭan; Viceroy hmasa ber.|
+|1863|Satyendranath Tagore, first Indian in ICS|Indian mi ICS exam tling hmasa ber (Rabindranath Tagore-a u).|
+|1882|Local Self Government Resolution (Ripon)|'Father of Local Self-Government'; tualchhung inrelbawlna bulṭantu.|
+|1885|INC founded, Bombay; W.C. Bonnerjee first President|A.O. Hume-a din; Gokuldas Tejpal Sanskrit College-ah inkhawm hmasa ber neih a ni.|
+
+## 4. Partition of Bengal, Muslim League & Early Movements (1905–1916)
+
+|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
+|---|---|---|
+|1905|Partition of Bengal (Curzon); Swadeshi begins|Bengal ṭhen darh a ni; British bungrua hnawlna (Boycott/Swadeshi) a chhuak.|
+|1905|Servants of India Society (Gokhale)|Ram rawngbawltu inpe zo tur chher chhuahna pawl (Gandhi-a zirtirtu).|
+|1906|Muslim League, Dhaka|Aga Khan leh Nawab Salimullah-te hoa Muslim pawl din.|
+|1911|Partition annulled; capital to Delhi announced|Bengal ṭhen darh sut leh a ni; khawpui Calcutta aṭangin Delhi-ah sawn.|
+|1916|Lucknow Pact|INC leh Muslim League an inrem a, INC chhungkua (Moderates & Extremists) an inpumkhat leh.|
+|1916|"Swaraj is my birthright" (Tilak, Home Rule era)|"Zalenna hi ka pianpui dikna a ni a, ka nei ngei bawk ang" tih thu lar.|
+
+## 5. Gandhian Mass Movements & Constitutional Reforms (1918–1935)
+
+|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
+|---|---|---|
+|1918|Ahmedabad Mill Strike (first hunger strike)|Gandhi-a chaw nghei (hunger strike) hmasak ber; Plague bonus chungchang.|
+|1919|Rowlatt Act and Satyagraha|'Black Act'; thubuai nei loa man leh tan tir theihna dan dodalna.|
+|13 Apr 1919|Jallianwala Bagh Massacre|Amritsar-ah General Dyer-a'n mipui pawisawi lo a kahhlum tir ṭeuh.|
+|Sept 1920|Special Congress session, Calcutta: Non-Cooperation|Lala Lajpat Rai kaihhruaina hnuaiah Non-Cooperation Movement pawm a ni.|
+|1927|Simon Commission appointed|'All-White Commission' (Indian pakhat mah tel lo); India-in an dodal nasa.|
+|12 Mar 1930|Dandi March begins, Sabarmati|Mi 78 nen chi (salt) dan bawhchhe tura kea an kal ṭan ni.|
+|Sept–Dec 1931|Second Round Table Conference|INC aiawha Mahatma Gandhi a tel awmchhun.|
+|1935|GoI Act: provincial autonomy|State (Province)-ah mahnia inrelbawlna pek a ni; Indian Danpui innghahna bulpui.|
+
+## 6. Final Struggle, Independence & Constitution (1943–1949)
+
+|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
+|---|---|---|
+|1943|INA revived by Bose, Singapore|Netaji Subhas Chandra Bose-a'n Azad Hind Fauj a din thar leh a, "Delhi Chalo" a ti.|
+|16 Aug 1946|Direct Action Day|Muslim League-in Pakistan an phutna avanga tualchhung buaina rapthlak chhuah ni.|
+|18 Jul 1947|Indian Independence Act gets royal assent|British Lal in India zalenna dan hming a ziah hnan ni.|
+|15 Aug 1947|Independence / Dominion Status|India-in zalenna a hmu a, Pakistan nen ram hran an ni.|
+|26 Nov 1949|Constitution adopted|Danpui siam zawh leh pawm ni (Constitution Day).|
 
 
 
