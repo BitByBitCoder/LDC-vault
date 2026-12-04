@@ -5,9 +5,8 @@
   
 ## 16 — Important Dates Only
 
-# 16 — Important Dates Only (Categorized)
 
-## 1. European Arrival & British Expansion (1498–1793)
+### 1. European Arrival & British Expansion (1498–1793)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
@@ -17,7 +16,7 @@
 |1792|Treaty of Seringapatnam (Cornwallis)|Tipu Sultan-a'n a ram zatve a chan a, indona man a chawi.|
 |1793|Permanent Settlement of Bengal (Cornwallis)|Zamindari system; chhiah (land revenue) kumhlun atana bithliah.|
 
-## 2. Social Reforms, Education & Economy (1818–1897)
+### 2. Social Reforms, Education & Economy (1818–1897)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
@@ -28,7 +27,7 @@
 |1875|Arya Samaj, Bombay (Dayanand)|"Vedas-ah kir leh ang u" (Go back to the Vedas) tih thupui hmangin din a ni.|
 |1897|Ramakrishna Mission (Vivekananda)|A zirtirtu Ramakrishna Paramahamsa hming chawia mirethei ṭanpui pawl din.|
 
-## 3. 1857 Revolt & Administrative Milestones (1857–1885)
+### 3. 1857 Revolt & Administrative Milestones (1857–1885)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
@@ -38,7 +37,7 @@
 |1882|Local Self Government Resolution (Ripon)|'Father of Local Self-Government'; tualchhung inrelbawlna bulṭantu.|
 |1885|INC founded, Bombay; W.C. Bonnerjee first President|A.O. Hume-a din; Gokuldas Tejpal Sanskrit College-ah inkhawm hmasa ber neih a ni.|
 
-## 4. Partition of Bengal, Muslim League & Early Movements (1905–1916)
+### 4. Partition of Bengal, Muslim League & Early Movements (1905–1916)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
@@ -49,7 +48,7 @@
 |1916|Lucknow Pact|INC leh Muslim League an inrem a, INC chhungkua (Moderates & Extremists) an inpumkhat leh.|
 |1916|"Swaraj is my birthright" (Tilak, Home Rule era)|"Zalenna hi ka pianpui dikna a ni a, ka nei ngei bawk ang" tih thu lar.|
 
-## 5. Gandhian Mass Movements & Constitutional Reforms (1918–1935)
+### 5. Gandhian Mass Movements & Constitutional Reforms (1918–1935)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
@@ -62,7 +61,7 @@
 |Sept–Dec 1931|Second Round Table Conference|INC aiawha Mahatma Gandhi a tel awmchhun.|
 |1935|GoI Act: provincial autonomy|State (Province)-ah mahnia inrelbawlna pek a ni; Indian Danpui innghahna bulpui.|
 
-## 6. Final Struggle, Independence & Constitution (1943–1949)
+### 6. Final Struggle, Independence & Constitution (1943–1949)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
