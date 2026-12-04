@@ -1,5 +1,5 @@
 # 05 — Gandhi & His Movements
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[Modern History Vault/🇮🇳 Modern Indian History — INDEX|← Back to Index]]
 
 ---
 

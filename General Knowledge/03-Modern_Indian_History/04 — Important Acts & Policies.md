@@ -1,5 +1,5 @@
 # 04 — Important Acts & Policies
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[Modern History Vault/🇮🇳 Modern Indian History — INDEX|← Back to Index]]
 
 ---
 

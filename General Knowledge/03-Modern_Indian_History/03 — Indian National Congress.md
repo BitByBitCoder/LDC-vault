@@ -1,5 +1,5 @@
 # 03 — Indian National Congress
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[Modern History Vault/🇮🇳 Modern Indian History — INDEX|← Back to Index]]
 
 ---
 
