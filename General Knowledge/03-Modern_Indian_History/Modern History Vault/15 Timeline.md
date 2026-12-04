@@ -4,8 +4,8 @@
 
   
 
-⭐ = appears in the "Questions From Your Papers" or Flash Facts sections
 
+## All Timeline
 ## 1. Europeans and British Expansion (1498–1856)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
