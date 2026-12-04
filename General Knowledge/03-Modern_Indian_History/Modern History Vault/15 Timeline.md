@@ -150,11 +150,11 @@
 
 ## 6. Tenures: British Prime Ministers
 
-|**Period**|**Name**|**Hrilhfiahna / Key Fact (Mizo)**|
-|---|---|---|
-|1916–22|Lloyd George|Indopui I-na tawp lai, Montagu Declaration (1917) leh Jallianwala Bagh laia PM.|
-|1924–29|Stanley Baldwin|Simon Commission (1927) din laia British PM.|
-|1929–35|Ramsay MacDonald|Round Table Conferences vawi 3 leh Communal Award (1932) puangtu.|
-|1937–40|Neville Chamberlain|Indopui II-na inṭan laia British PM.|
-|1940–45|Churchill|Indopui II-na hruaitu; Cripps Mission tirhtu leh Gandhi-a "half-naked fakir" titu.|
-|1945–51|Attlee|Labour Party PM; India zalenna petu leh Indian Independence Act 1947 pass-tu.|
+| **Period** | **Name**            | **Hrilhfiahna / Key Fact (Mizo)**                                                  |
+| ---------- | ------------------- | ---------------------------------------------------------------------------------- |
+| 1916–22    | Lloyd George        | Indopui I-na tawp lai, Montagu Declaration (1917) leh Jallianwala Bagh laia PM.    |
+| 1924–29    | Stanley Baldwin     | Simon Commission (1927) din laia British PM.                                       |
+| 1929–35    | Ramsay MacDonald    | Round Table Conferences vawi 3 leh Communal Award (1932) puangtu.                  |
+| 1937–40    | Neville Chamberlain | Indopui II-na inṭan laia British PM.                                               |
+| 1940–45    | Churchill           | Indopui II-na hruaitu; Cripps Mission tirhtu leh Gandhi-a "half-naked fakir" titu. |
+| 1945–51    | Attlee              | Labour Party PM; India zalenna petu leh Indian Independence Act 1947 pass-tu.      |
