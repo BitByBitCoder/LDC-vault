@@ -4,9 +4,49 @@
 
   
 
+## Imp Timeline
 
+# 16 — Important Dates Only
+
+| Date / Year   | Event                                                       |
+| ------------- | ----------------------------------------------------------- |
+| 1498          | Portuguese arrive first (Vasco da Gama, Calicut)            |
+| 1510          | Albuquerque abolishes Sati in Goa                           |
+| 1717          | Farrukhsiyar's duty-free trade farman to EIC                |
+| 1792          | Treaty of Seringapatnam (Cornwallis)                        |
+| 1793          | Permanent Settlement of Bengal (Cornwallis)                 |
+| 1818          | Fort Gloster, Calcutta: earliest cotton mill attempt        |
+| 1829          | Sati abolished, Regulation XVII (Bentinck)                  |
+| 1854          | Wood's Dispatch                                             |
+| 1854          | First successful modern cotton mill, Bombay (Cawasji Davar) |
+| 10 May 1857   | Revolt begins at Meerut (Canning)                           |
+| 1858          | Queen's Proclamation; GoI Act; Canning first Viceroy        |
+| 1863          | Satyendranath Tagore, first Indian in ICS                   |
+| 1875          | Arya Samaj, Bombay (Dayanand)                               |
+| 1882          | Local Self Government Resolution (Ripon)                    |
+| 1885          | INC founded, Bombay; W.C. Bonnerjee first President         |
+| 1897          | Ramakrishna Mission (Vivekananda)                           |
+| 1905          | Partition of Bengal (Curzon); Swadeshi begins               |
+| 1905          | Servants of India Society (Gokhale)                         |
+| 1906          | Muslim League, Dhaka                                        |
+| 1911          | Partition annulled; capital to Delhi announced              |
+| 1916          | Lucknow Pact                                                |
+| 1916          | "Swaraj is my birthright" (Tilak, Home Rule era)            |
+| 1918          | Ahmedabad Mill Strike (first hunger strike)                 |
+| 1919          | Rowlatt Act and Satyagraha                                  |
+| 13 Apr 1919   | Jallianwala Bagh Massacre                                   |
+| Sept 1920     | Special Congress session, Calcutta: Non-Cooperation         |
+| 1927          | Simon Commission appointed                                  |
+| 12 Mar 1930   | Dandi March begins, Sabarmati                               |
+| Sept–Dec 1931 | Second Round Table Conference                               |
+| 1935          | GoI Act: provincial autonomy                                |
+| 1943          | INA revived by Bose, Singapore                              |
+| 16 Aug 1946   | Direct Action Day                                           |
+| 18 Jul 1947   | Indian Independence Act gets royal assent                   |
+| 15 Aug 1947   | Independence / Dominion Status                              |
+| 26 Nov 1949   | Constitution adopted                                        |
 ## All Timeline
-## 1. Europeans and British Expansion (1498–1856)
+### 1. Europeans and British Expansion (1498–1856)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
@@ -34,7 +74,7 @@
 |1855–56|Santhal Revolt|Sidhu leh Kanhu hoa hnam tenau (tribal) helna lian.|
 |1856|Widow Remarriage Act (Vidyasagar)|Hmeithai pasal neih leh phalna dan (Dalhousie-a'n a duang a, Canning-a'n a nemnghet).|
 
-## 2. Revolt and Early Nationalism (1857–1904)
+### 2. Revolt and Early Nationalism (1857–1904)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
@@ -58,7 +98,7 @@
 |⭐ 1897|Ramakrishna Mission (Vivekananda)|A zirtirtu Ramakrishna Paramahamsa hming chawia mirethei ṭanpui pawl din.|
 |1899–1900|Munda Revolt (Birsa)|'Ulgulan' (Great Tumult); Jharkhand vela Birsa Munda hoa helna.|
 
-## 3. National Movement (1905–1929)
+### 3. National Movement (1905–1929)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
@@ -89,7 +129,7 @@
 |1928|Nehru Report|Motilal Nehru kaihhruaina hnuaia Indian-ten Danpui (Constitution) an duan hmasak ber.|
 |Dec 1929|Purna Swaraj resolution, Lahore|Jawaharlal Nehru kaihhruaina hnuaiah Zalenna famkim (Complete Independence) puanchhuah a ni.|
 
-## 4. Towards Independence (1930–1961)
+### 4. Towards Independence (1930–1961)
 
 |**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
@@ -123,7 +163,7 @@
 |26 Jan 1950|Constitution in force; Republic|India chu Republic ram (mipui sorkar) a lo ni ta.|
 |1961|Portuguese leave Goa|Operation Vijay hmangin Goa, Daman & Diu chhanchhuah a ni.|
 
-## 5. Tenures: Governors, GGs and Viceroys
+### 5. Tenures: Governors, GGs and Viceroys
 
 |**Period**|**Name**|**Hrilhfiahna / Key Fact (Mizo)**|
 |---|---|---|
@@ -148,7 +188,7 @@
 |1943–47|Wavell|Shimla Conference (1945) leh Cabinet Mission lo thlen laia Viceroy.|
 |1947|Mountbatten (last Viceroy)|British Viceroy hnuhnung ber leh Independent India GG hmasa ber.|
 
-## 6. Tenures: British Prime Ministers
+### 6. Tenures: British Prime Ministers
 
 | **Period** | **Name**            | **Hrilhfiahna / Key Fact (Mizo)**                                                  |
 | ---------- | ------------------- | ---------------------------------------------------------------------------------- |
