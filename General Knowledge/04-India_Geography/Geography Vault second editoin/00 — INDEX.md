@@ -1,4 +1,4 @@
-# 🌍 Geography — INDEX
+# 🌍 Geography — Second Edition
 > **Source:** 126 Geography questions from your Mizoram LDC papers (2023 to Nov 2026)
 > **Structure:** One file per topic, ordered **High → Low**
 
