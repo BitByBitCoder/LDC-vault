@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-| Metric | Value |
-|--------|-------|
-| Polity questions | 120 |
-| Topic files | 11 |
+| Metric            | Value                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------- |
+| Polity questions  | 120                                                                                    |
+| Topic files       | 11                                                                                     |
 | Answers marked ⚠️ | Current-affairs and Mizoram-people items. Check these against each paper's printed key |
 
 **Legend:** no mark = confident · ⚠️ = verify (office-holders change, or my recall is not certain)
