@@ -1,6 +1,6 @@
 # 15 — Chronological Timeline (Modern Indian History)
 
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
   
 ## 16 — Important Dates Only

@@ -1,5 +1,5 @@
 # 01 — Governors, Governor-General & Viceroy
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 35 (pp 121–124) · 🔴 **HIGH** · 13 questions · Most repeated topic. Learn the table by heart.
 

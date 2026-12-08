@@ -1,5 +1,5 @@
 # 06 — Gandhian Era: Second Phase
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 33 (pp 111–115) · 🟡 **MEDIUM** · 4 questions
 

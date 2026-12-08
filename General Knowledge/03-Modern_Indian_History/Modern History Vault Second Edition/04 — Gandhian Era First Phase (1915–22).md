@@ -1,5 +1,5 @@
 # 04 — Gandhian Era: First Phase
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 31 (pp 104–107) · 🔴 **HIGH** · 7 questions · Rowlatt + Jallianwala = every paper.
 

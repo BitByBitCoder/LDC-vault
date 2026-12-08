@@ -1,5 +1,5 @@
 # 01 — British Governors & Viceroys
-[[Modern History Vault/🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[Modern History Vault Second Edition/🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > Most repeated topic in your papers. 1-2 questions every paper.
 

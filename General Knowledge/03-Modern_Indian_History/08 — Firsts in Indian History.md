@@ -1,5 +1,5 @@
 # 08 — Firsts in Indian History
-[[Modern History Vault/🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[Modern History Vault Second Edition/🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > Pure memorization. 1 question almost every paper. Fast marks.
 

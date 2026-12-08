@@ -1,5 +1,5 @@
 # 09 — Arrival of European Companies
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 23 (pp 80–81) · 🟡 **MEDIUM** · 3 questions
 

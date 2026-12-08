@@ -1,5 +1,5 @@
 # 11 — Development of Press and Education in India
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 28 (pp 93–94) · 🟢 **LOW** · 1 question
 

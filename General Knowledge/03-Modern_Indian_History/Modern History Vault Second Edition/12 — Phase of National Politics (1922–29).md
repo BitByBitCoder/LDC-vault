@@ -1,5 +1,5 @@
 # 12 — Phase of National Politics (1922–29)
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 32 (pp 108–110) · 🟢 **LOW** · 1 question
 

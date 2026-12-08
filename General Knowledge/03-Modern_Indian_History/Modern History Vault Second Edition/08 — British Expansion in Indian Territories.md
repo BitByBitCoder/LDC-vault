@@ -1,5 +1,5 @@
 # 08 — British Expansion in Indian Territories
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 24 (pp 82–84) · 🟡 **MEDIUM** · 3 questions
 

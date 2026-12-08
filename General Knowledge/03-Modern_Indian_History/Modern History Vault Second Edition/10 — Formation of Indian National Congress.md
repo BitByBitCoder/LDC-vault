@@ -1,5 +1,5 @@
 # 10 — Formation of Indian National Congress
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 29 (pp 95–98) · 🟡 **MEDIUM** · 2 questions
 

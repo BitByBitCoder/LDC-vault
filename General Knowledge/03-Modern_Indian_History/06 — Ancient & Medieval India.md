@@ -1,5 +1,5 @@
 # 06 — Ancient & Medieval India
-[[Modern History Vault/🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[Modern History Vault Second Edition/🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > ⚠️ Low priority — only ~12 questions in your papers. Study after Modern India is solid.
 

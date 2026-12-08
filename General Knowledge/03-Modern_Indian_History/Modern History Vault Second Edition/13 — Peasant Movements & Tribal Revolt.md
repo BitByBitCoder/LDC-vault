@@ -1,5 +1,5 @@
 # 13 — Peasant Movements and Tribal Revolt
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 26 (pp 87–88) · ⚪ **IGNORE** · 0 questions in your papers
 

@@ -1,5 +1,5 @@
 # 07 — The Revolt of 1857
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 25 (pp 85–86) · 🟡 **MEDIUM** · 4 questions
 

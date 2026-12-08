@@ -1,5 +1,5 @@
 # 03 — Towards Independence
-[[🇮🇳 Modern Indian History — INDEX|← Back to Index]]
+[[🇮🇳 Modern Indian History Second Edition — INDEX|← Back to Index]]
 
 > 📖 Textbook Ch 34 (pp 116–120) · 🔴 **HIGH** · 8 questions · Clean, easy marks.
 
