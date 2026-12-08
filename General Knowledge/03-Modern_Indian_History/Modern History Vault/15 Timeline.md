@@ -153,28 +153,30 @@
 | **26 Nov 1949**         | Constitution adopted                          | Danpui siam zawh leh pawm ni (Constitution Day).                                  |
 | **26 Jan 1950**         | Constitution in force; Republic               | India chu Republic ram (mipui sorkar) a lo ni ta.                                 |
 ### Important dates
-|**Date / Year**|**Event**|**Hrilhfiahna / Key Fact (Mizo)**|
-|---|---|---|
-|10 May 1857|Revolt begins at Meerut (Canning)|1857 Indona (First War of Independence) inṭan ni tak (Mangal Pandey - Barrackpore).|
-|13 Apr 1919|Jallianwala Bagh Massacre|Amritsar-ah General Dyer-a'n mipui pawisawi lo a kahhlum tir ṭeuh.|
-|19 Dec 1929|Purna Swaraj resolution, Lahore|Jawaharlal Nehru kaihhruaina hnuaiah Zalenna famkim puanchhuah a ni (Ravi lui kamah 31 Dec 1929-ah puanzar/flag zarh a ni).|
-|26 Jan 1930|Purna Swaraj Day|Zalenna ni (Independence Day) hmasa ber anga hman a ni.|
-|12 Mar – 6 Apr 1930|Dandi March (Salt Satyagraha)|Sabarmati aṭanga Dandi thleng kea kalin chi an chhum a, CDM a inṭan.|
-|5 Mar 1931|Gandhi-Irwin Pact|Gandhi-a'n CDM a titawp lailawk a, 2nd RTC-a tel a remti.|
-|7 Sept – 1 Dec 1931|Second Round Table Conference|London-a RTC neihah INC aiawha Mahatma Gandhi a tel awmchhun.|
-|22 Mar 1942|Cripps Mission|Stafford Cripps Delhi a thleng (30 Mar-ah rawtna tarlan); Indopui II-naa India puihna zawnga lo kal; Gandhi-a'n "post-dated cheque" a ti.|
-|8 Aug 1942|Quit India Movement; "Do or Die"|Bombay-ah "India chhuahsan rawh u" tih resolution pass a ni a, 9 Aug-ah beihpui/man a ni.|
-|16 Aug 1946|Direct Action Day|Muslim League-in Pakistan an phutna avanga tualchhung buaina rapthlak chhuah ni.|
-|9 Dec 1946|First meeting of Constituent Assembly|Sachchidananda Sinha chu President lailawk (interim) a ni.|
-|13 Dec 1946|Objectives Resolution moved (Nehru)|Danpui thiltum bulpui (hnuhnunga Preamble lo ni ta) pharh a ni.|
-|3 Jun 1947|Mountbatten Plan|India leh Pakistan-a ram ṭhen darh dan tur ruahmanna.|
-|18 Jul 1947|Indian Independence Act gets royal assent|British Lal in India zalenna dan hming a ziah hnan ni.|
-|15 Aug 1947|Independence / Dominion Status|India-in zalenna a hmu a, Pakistan nen ram hran an ni.|
-|29 Aug 1947|Drafting Committee set up (Ambedkar)|Dr. B.R. Ambedkar kaihhruaina hnuaiah Danpui ziaktu pawl din a ni.|
-|26 Nov 1949|Constitution adopted|Danpui siam zawh leh pawm ni (Constitution Day).|
-|26 Jan 1950|Constitution in force; Republic|India chu Republic ram (mipui sorkar) a lo ni ta.|
 
-Dec 1929, Mar 1931, Sept–Dec 1931, Mar 1942 and Aug 1942 have only a month, no day. I can remove those rows if you want only full dates.
+|**Year**|**Exact Date**|**Event**|**Hrilhfiahna (Mizo)**|
+|---|---|---|---|
+|**1857**|**10 May 1857**|Revolt begins at Meerut|1857 Indona (First War of Independence) inṭan ni tak.|
+|**1885**|**28 Dec 1885**|Indian National Congress formed|Bombay-ah INC din ni.|
+|**1905**|**16 Oct 1905**|Partition of Bengal takes effect|Bengal ṭhen darh ni (Swadeshi Movement bul ṭanna).|
+|**1915**|**9 Jan 1915**|Gandhi returns from South Africa|Mahatma Gandhi India a lo haw ni (_Pravasi Bharatiya Divas_).|
+|**1919**|**13 Apr 1919**|Jallianwala Bagh Massacre|Amritsar-ah mipui pawisawi lo kahhlum an nih ni.|
+|**1920**|**1 Aug 1920**|Non-Cooperation Movement starts|NCM beihpui thlak ṭan ni.|
+|**1922**|**4 Feb 1922**|Chauri Chaura incident|Chauri Chaura thilthleng (NCM tihtawp chhan).|
+|**1930**|**26 Jan 1930**|Purna Swaraj Day|Zalenna ni hmasa ber anga hman ni.|
+|**1930**|**12 Mar 1930**|Dandi March begins|Sabarmati aṭanga Dandi kawng zawh ṭan ni.|
+|**1932**|**24 Sept 1932**|Poona Pact signed|Gandhi leh Ambedkar inremna thuthlung.|
+|**1942**|**8 Aug 1942**|Quit India Movement resolution|"India chhuahsan rawh u" resolution pass ni.|
+|**1946**|**9 Dec 1946**|First Constituent Assembly meet|Danpui siamtu pawl ṭhutkhawm hmasa ber ni.|
+|**1947**|**15 Aug 1947**|India gets Independence|India zalenna hmuh ni.|
+|**1949**|**26 Nov 1949**|Constitution adopted|Danpui pawm ni (Constitution Day).|
+|**1950**|**26 Jan 1950**|Republic Day (Constitution in force)|India Republic ram a nih ṭan ni.|
+
+### Quick Memory Trick
+
+- Learn the **year** for every event first so your timeline order stays clear.
+    
+- Memorize **exact dates** first for holidays and landmark days you already hear every year: **9 Jan**, **26 Jan**, **15 Aug**, **26 Nov**.
 
 ## All Timeline
 ### 1. Europeans and British Expansion (1498–1856)
