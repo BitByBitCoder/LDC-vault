@@ -55,14 +55,12 @@
             "id": "43c9a817c6eb09ad",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "General Knowledge/02-Indian_Polity_Constitution/Important Note/🏛️ Indian Polity & Constitution — INDEX.md",
-                "mode": "source",
-                "source": false
+                "file": "General Knowledge/02-Indian_Polity_Constitution/Important Note/Indian constitution Parts.png"
               },
-              "icon": "lucide-file",
-              "title": "🏛️ Indian Polity & Constitution — INDEX"
+              "icon": "lucide-image",
+              "title": "Indian constitution Parts"
             }
           }
         ],
@@ -239,13 +237,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fae9520d72428e28",
+  "active": "43c9a817c6eb09ad",
   "lastOpenFiles": [
-    "General Knowledge/02-Indian_Polity_Constitution/Important Note/🏛️ Indian Polity & Constitution — INDEX.md",
+    "General Knowledge/02-Indian_Polity_Constitution/Important Note/19 constitution part.md.md",
     "General Knowledge/02-Indian_Polity_Constitution/Important Note/00 - Important Dates Chronological order.md",
+    "General Knowledge/02-Indian_Polity_Constitution/Important Note/🏛️ Indian Polity & Constitution — INDEX.md",
     "General Knowledge/02-Indian_Polity_Constitution/Important Note/01 — Constitution Basics.md",
     "General Knowledge/02-Indian_Polity_Constitution/Important Note/18 — UPSC & Constitutional Bodies.md",
-    "General Knowledge/02-Indian_Polity_Constitution/Important Note/19 constitution part.md.md",
     "General Knowledge/02-Indian_Polity_Constitution/Important Note/21 - First of.md",
     "General Knowledge/03-Modern_Indian_History/Modern History Vault Second Edition/03 — Towards Independence (1935–47).md",
     "General Knowledge/03-Modern_Indian_History/Modern History Vault Second Edition/anki file/modern_india_anki.txt",
