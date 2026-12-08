@@ -154,23 +154,23 @@
 | **26 Jan 1950**         | Constitution in force; Republic               | India chu Republic ram (mipui sorkar) a lo ni ta.                                 |
 ### Important dates
 
-|**Year**|**Exact Date**|**Event**|**Hrilhfiahna (Mizo)**|
-|---|---|---|---|
-|**1857**|**10 May 1857**|Revolt begins at Meerut|1857 Indona (First War of Independence) inṭan ni tak.|
-|**1885**|**28 Dec 1885**|Indian National Congress formed|Bombay-ah INC din ni.|
-|**1905**|**16 Oct 1905**|Partition of Bengal takes effect|Bengal ṭhen darh ni (Swadeshi Movement bul ṭanna).|
-|**1915**|**9 Jan 1915**|Gandhi returns from South Africa|Mahatma Gandhi India a lo haw ni (_Pravasi Bharatiya Divas_).|
-|**1919**|**13 Apr 1919**|Jallianwala Bagh Massacre|Amritsar-ah mipui pawisawi lo kahhlum an nih ni.|
-|**1920**|**1 Aug 1920**|Non-Cooperation Movement starts|NCM beihpui thlak ṭan ni.|
-|**1922**|**4 Feb 1922**|Chauri Chaura incident|Chauri Chaura thilthleng (NCM tihtawp chhan).|
-|**1930**|**26 Jan 1930**|Purna Swaraj Day|Zalenna ni hmasa ber anga hman ni.|
-|**1930**|**12 Mar 1930**|Dandi March begins|Sabarmati aṭanga Dandi kawng zawh ṭan ni.|
-|**1932**|**24 Sept 1932**|Poona Pact signed|Gandhi leh Ambedkar inremna thuthlung.|
-|**1942**|**8 Aug 1942**|Quit India Movement resolution|"India chhuahsan rawh u" resolution pass ni.|
-|**1946**|**9 Dec 1946**|First Constituent Assembly meet|Danpui siamtu pawl ṭhutkhawm hmasa ber ni.|
-|**1947**|**15 Aug 1947**|India gets Independence|India zalenna hmuh ni.|
-|**1949**|**26 Nov 1949**|Constitution adopted|Danpui pawm ni (Constitution Day).|
-|**1950**|**26 Jan 1950**|Republic Day (Constitution in force)|India Republic ram a nih ṭan ni.|
+| **Year** | **Exact Date**   | **Event**                            | **Hrilhfiahna (Mizo)**                                        |
+| -------- | ---------------- | ------------------------------------ | ------------------------------------------------------------- |
+| **1857** | **10 May 1857**  | Revolt begins at Meerut              | 1857 Indona (First War of Independence) inṭan ni tak.         |
+| **1885** | **28 Dec 1885**  | Indian National Congress formed      | Bombay-ah INC din ni.                                         |
+| **1905** | **16 Oct 1905**  | Partition of Bengal takes effect     | Bengal ṭhen darh ni (Swadeshi Movement bul ṭanna).            |
+| **1915** | **9 Jan 1915**   | Gandhi returns from South Africa     | Mahatma Gandhi India a lo haw ni (_Pravasi Bharatiya Divas_). |
+| **1919** | **13 Apr 1919**  | Jallianwala Bagh Massacre            | Amritsar-ah mipui pawisawi lo kahhlum an nih ni.              |
+| **1920** | **1 Aug 1920**   | Non-Cooperation Movement starts      | NCM beihpui thlak ṭan ni.                                     |
+| **1922** | **4 Feb 1922**   | Chauri Chaura incident               | Chauri Chaura thilthleng (NCM tihtawp chhan).                 |
+| 1930     | 26 Jan 1930      | Purna Swaraj Day                     | Zalenna ni hmasa ber anga hman ni.                            |
+| 1930     | 12 Mar 1930      | Dandi March begins                   | Sabarmati aṭanga Dandi kawng zawh ṭan ni.                     |
+| **1932** | **24 Sept 1932** | Poona Pact signed                    | Gandhi leh Ambedkar inremna thuthlung.                        |
+| **1942** | **8 Aug 1942**   | Quit India Movement resolution       | "India chhuahsan rawh u" resolution pass ni.                  |
+| **1946** | **9 Dec 1946**   | First Constituent Assembly meet      | Danpui siamtu pawl ṭhutkhawm hmasa ber ni.                    |
+| **1947** | **15 Aug 1947**  | India gets Independence              | India zalenna hmuh ni.                                        |
+| **1949** | **26 Nov 1949**  | Constitution adopted                 | Danpui pawm ni (Constitution Day).                            |
+| **1950** | **26 Jan 1950**  | Republic Day (Constitution in force) | India Republic ram a nih ṭan ni.                              |
 
 ### Quick Memory Trick
 
