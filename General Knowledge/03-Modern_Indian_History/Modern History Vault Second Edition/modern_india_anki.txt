@@ -1,0 +1,110 @@
+#separator:tab
+#html:false
+#tags column:3
+#deck:Mizoram LDC::Modern India
+#notetype:Basic
+Treaty of Seringapatnam (1792): who was the British side?	Lord Cornwallis (NOT Wellesley — he finished Tipu in 1799)	Governors_Viceroys
+Who introduced the Doctrine of Lapse?	Lord Dalhousie	Governors_Viceroys
+Governor-General during the Revolt of 1857?	Lord Canning (NOT Dalhousie — he left in 1856)	Governors_Viceroys
+First Viceroy of India?	Lord Canning (1858)	Governors_Viceroys
+Permanent Settlement of Bengal — who and when?	Lord Cornwallis, 1793	Governors_Viceroys
+Father of Civil Services in India?	Lord Cornwallis (NOT Warren Hastings)	Governors_Viceroys
+Father of Local Self Government?	Lord Ripon (Resolution of 1882)	Governors_Viceroys
+Viceroy at the time of Jallianwala Bagh?	Lord Chelmsford (General Dyer was the officer) — NOT Irwin/Reading/Curzon	Governors_Viceroys
+Last Viceroy of India?	Lord Mountbatten (NOT Wavell/Linlithgow)	Governors_Viceroys
+First Indian to crack/enter the ICS?	Satyendranath Tagore (1863), elder brother of Rabindranath	Governors_Viceroys
+Where was the ICS exam held initially?	London only (open competition from 1853–55)	Governors_Viceroys
+Who abolished Sati by law in British India?	Lord Bentinck, 1829 (Regulation XVII)	Governors_Viceroys
+First Governor-General of Bengal (Regulating Act 1773)?	Warren Hastings	Governors_Viceroys
+Who introduced the Subsidiary Alliance and defeated Tipu in 1799?	Lord Wellesley	Governors_Viceroys
+Railways, Telegraph, Post Office introduced under which GG?	Lord Dalhousie	Governors_Viceroys
+Vernacular Press Act 1878 and Arms Act 1878 — which Viceroy?	Lord Lytton	Governors_Viceroys
+Ilbert Bill (1883) — which Viceroy?	Lord Ripon	Governors_Viceroys
+Who made the Partition of Bengal (1905)?	Lord Curzon	Governors_Viceroys
+Who annulled the Partition of Bengal (1911) and shifted capital to Delhi?	Lord Hardinge II	Governors_Viceroys
+Morley-Minto Reforms 1909 — which Viceroy?	Lord Minto II	Governors_Viceroys
+Dandi March (1930) and Gandhi-Irwin Pact (1931) — which Viceroy?	Lord Irwin	Governors_Viceroys
+Quit India 1942 and Cripps Mission — which Viceroy?	Lord Linlithgow	Governors_Viceroys
+Cabinet Mission 1946 — which Viceroy?	Lord Wavell	Governors_Viceroys
+Financial decentralisation (1870) — which Viceroy?	Lord Mayo	Governors_Viceroys
+Dual Government in Bengal and Plassey 1757 — who?	Robert Clive	Governors_Viceroys
+Non-Cooperation ended after Chauri Chaura (1922) — which Viceroy?	Lord Reading	Governors_Viceroys
+When was Sati abolished (British India) and by whom?	1829, Bentinck	Reform_Movements
+First person to abolish Sati?	Alfonso de Albuquerque (Goa, 1510). If only British names are given → Bentinck	Reform_Movements
+Founder of Arya Samaj?	Swami Dayanand Saraswati (Bombay, 1875)	Reform_Movements
+'Go back to the Vedas' — slogan of?	Swami Dayanand Saraswati	Reform_Movements
+Dayanand's original name?	Mul Shankar	Reform_Movements
+Which book did Dayanand write?	Satyarth Prakash (also started Shuddhi)	Reform_Movements
+Movement founded by Vivekananda?	Ramakrishna Mission (1897, Belur)	Reform_Movements
+Birth name of Vivekananda?	Narendranath Datta	Reform_Movements
+Original founders of the Theosophical Society?	Madame Blavatsky + H.S. Olcott (1875, New York). NOT Besant, NOT Hume	Reform_Movements
+Who led the Theosophical Society from 1907?	Annie Besant (HQ at Adyar)	Reform_Movements
+Founder of Servants of India Society?	Gopal Krishna Gokhale (1905)	Reform_Movements
+Brahmo Samaj — founder, place, year?	Raja Ram Mohan Roy, Calcutta, 1828	Reform_Movements
+Satyashodhak Samaj (1873) founder?	Jyotiba Phule	Reform_Movements
+Widow Remarriage Act (1856) — whose effort?	Ishwar Chandra Vidyasagar	Reform_Movements
+Aligarh movement (1875) founder?	Sir Syed Ahmad Khan	Reform_Movements
+Which Act introduced provincial autonomy?	Government of India Act 1935 (NOT 1919 — that was Dyarchy)	Towards_Independence
+Aim of the Cripps Mission (1942)?	Win Indian cooperation in WWII by offering Dominion Status after the war + Constituent Assembly (NOT immediate independence)	Towards_Independence
+Where was the INA formed in 1943?	Singapore (revived by Subhas Bose; first INA 1942 under Mohan Singh)	Towards_Independence
+Direct Action Day (Muslim League) — date?	16 August 1946 (Calcutta riots)	Towards_Independence
+Indian Independence Act — month/year?	July 1947 (royal assent 18 July) — NOT August	Towards_Independence
+Date India attained Dominion Status/Independence?	15 August 1947	Towards_Independence
+Which princely states did not accede initially?	Hyderabad & Junagadh (Kashmir acceded Oct 1947)	Towards_Independence
+1937 provincial elections — result?	Congress ministries formed	Towards_Independence
+Mountbatten Plan — date?	3 June 1947	Towards_Independence
+India became a Republic in?	1950	Towards_Independence
+Rowlatt Act (1919) allowed the British to?	Arrest and detain without trial (up to 2 years)	Gandhi_Phase1
+Satyagraha of 1919 was against which Act?	Rowlatt Act	Gandhi_Phase1
+Gandhi's first hunger strike?	Ahmedabad Mill Strike (1918) — NOT Champaran	Gandhi_Phase1
+Gandhi's first Satyagraha in India?	Champaran (1917, Bihar, indigo)	Gandhi_Phase1
+Kheda Satyagraha — year and place?	1918, Gujarat	Gandhi_Phase1
+Jallianwala Bagh — date and place?	13 April 1919, Amritsar	Gandhi_Phase1
+Why did Tagore give up his knighthood?	Jallianwala Bagh Massacre	Gandhi_Phase1
+Special Congress session on Non-Cooperation (Calcutta) — year and president?	September 1920, Lala Lajpat Rai (Nagpur Dec 1920 confirmed it)	Gandhi_Phase1
+Non-Cooperation Movement (1920–22) ended due to?	Chauri Chaura incident	Gandhi_Phase1
+Father of Indian Unrest?	Bal Gangadhar Tilak	National_Movement_1905_16
+Partition of Bengal annulled in?	1911	National_Movement_1905_16
+Founder of All India Muslim League?	Nawab Salimullah Khan (Dhaka, 1906); Aga Khan first president	National_Movement_1905_16
+Newspaper started by Annie Besant?	New India (also Commonweal, 1914)	National_Movement_1905_16
+Tilak's newspapers?	Kesari and Mahratta	National_Movement_1905_16
+Lucknow Pact 1916 — between whom?	INC and Muslim League	National_Movement_1905_16
+Surat split — year and sides?	1907, Moderates vs Extremists	National_Movement_1905_16
+Morley-Minto Reforms 1909 — key feature?	Separate electorates for Muslims	National_Movement_1905_16
+Home Rule Leagues (1916) — founders?	Tilak (April), Annie Besant (Sept)	National_Movement_1905_16
+Dandi March — start date?	12 March 1930 (ended 6 April, 24 days, ~241 miles)	Gandhi_Phase2
+Salt March began from?	Sabarmati Ashram, Ahmedabad	Gandhi_Phase2
+Gandhi's inspiration for Civil Disobedience?	Henry David Thoreau	Gandhi_Phase2
+Who represented Congress at the Second Round Table Conference?	Gandhi alone (London, 1931). First RTC (1930): Congress absent	Gandhi_Phase2
+Gandhi-Irwin Pact — year?	March 1931	Gandhi_Phase2
+Communal Award / Poona Pact — year?	1932	Gandhi_Phase2
+'Magna Carta of the Indian people'?	Queen Victoria's Proclamation (1858) — NOT Wood's Dispatch	Revolt_1857
+Where and when did the Revolt of 1857 start?	Meerut, 10 May 1857 (Mangal Pandey, Barrackpore, March 1857)	Revolt_1857
+Immediate cause of the Revolt of 1857?	Greased cartridges of the Enfield rifle (+ Doctrine of Lapse)	Revolt_1857
+Major leaders of the Revolt of 1857?	Bahadur Shah Zafar, Rani Lakshmibai, Nana Sahib, Tantia Tope, Kunwar Singh	Revolt_1857
+Result of the Revolt — which Act?	Government of India Act 1858 — Company rule ended, Crown took over	Revolt_1857
+Impact of Industrial Revolution on India (early 19th c.)?	Indian handicrafts were ruined	British_Expansion
+First modern cotton textile mill in India?	1854, Bombay (Cawasji Davar). Fort Gloster, Calcutta (1818) was earliest attempt	British_Expansion
+Plassey and Buxar — years?	1757 (Clive) and 1764	British_Expansion
+Third Mysore War / Seringapatnam — years?	1790–92	British_Expansion
+States annexed by Doctrine of Lapse?	Satara, Jhansi, Sambalpur	British_Expansion
+First Europeans to come to India?	Portuguese (Vasco da Gama, Calicut, 1498) — NOT British	European_Companies
+First to come, last to leave?	Portuguese (left Goa 1961)	European_Companies
+Order of arrival of European companies?	Portuguese 1498 → English 1600 → Dutch 1602 → Danish 1616 → French 1664	European_Companies
+Last European company to COME to India?	French	European_Companies
+Mughal emperor who gave duty-free farman to EIC (1717)?	Farrukhsiyar — NOT Jahangir	European_Companies
+First President of INC?	W.C. Bonnerjee (1885) — NOT A.O. Hume	INC_Formation
+Who founded INC (1885, Bombay)?	A.O. Hume	INC_Formation
+'Poverty and Un-British Rule in India' — Drain of Wealth?	Dadabhai Naoroji (NOT R.C. Dutt)	INC_Formation
+Dadabhai Naoroji — INC president in which years?	1886, 1893, 1906	INC_Formation
+Delegates at the first INC session?	72	INC_Formation
+Wood's Dispatch — year and nickname?	1854, 'Magna Carta of English Education'	Press_Education
+Wood's Dispatch recommended?	Universities (Calcutta, Bombay, Madras 1857), Grants-in-Aid, vernacular primary schools (NOT English at all levels)	Press_Education
+Why was the Simon Commission (1927) boycotted?	It had no Indian members (all-white)	National_Politics_1922_29
+Swaraj Party (1923) founders?	C.R. Das and Motilal Nehru	National_Politics_1922_29
+Purna Swaraj resolution — year and place?	Dec 1929, Lahore	National_Politics_1922_29
+Nehru Report — year?	1928	National_Politics_1922_29
+Santhal Revolt — year?	1855–56	Peasant_Tribal
+Indigo Revolt — year?	1859–60	Peasant_Tribal
+Deccan Riots — year?	1875	Peasant_Tribal
+Munda Revolt (Birsa) — year?	1899–1900	Peasant_Tribal
