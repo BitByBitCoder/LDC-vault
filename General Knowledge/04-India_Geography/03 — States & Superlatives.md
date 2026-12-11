@@ -2,7 +2,7 @@
 [[🌏 India Geography — INDEX|← Back to Index]]
 
 ---
-[State and superlative canvas](gk%20canvas/State%20and%20superlative%20canvas.canvas)
+[State and superlative canvas](store/gk%20canvas/State%20and%20superlative%20canvas.canvas)
 ## Questions From Your Papers
 
 | Question                                | Answer                                    |
