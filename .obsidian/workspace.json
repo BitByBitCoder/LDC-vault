@@ -55,12 +55,14 @@
             "id": "43c9a817c6eb09ad",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "General Knowledge/04-India_Geography/6 region.jpeg"
+                "file": "General Knowledge/04-India_Geography/07 -- Important Passes of india.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "6 region"
+              "icon": "lucide-file",
+              "title": "07 -- Important Passes of india"
             }
           }
         ],
@@ -239,6 +241,16 @@
   },
   "active": "43c9a817c6eb09ad",
   "lastOpenFiles": [
+    "General Knowledge/04-India_Geography/16 -- Passage Important.md",
+    "General Knowledge/04-India_Geography/15 -- Cordinial Direction.md",
+    "General Knowledge/04-India_Geography/14 -- India Famous for.md",
+    "General Knowledge/04-India_Geography/13 -- Crops.md",
+    "General Knowledge/04-India_Geography/12 -- of what.md",
+    "General Knowledge/04-India_Geography/11 -- Known for.md",
+    "General Knowledge/04-India_Geography/10 -- 6 region.md",
+    "General Knowledge/04-India_Geography/09 -- Ghats of India.md",
+    "General Knowledge/04-India_Geography/6 region.jpeg",
+    "General Knowledge/04-India_Geography/09 -- Geographical Sobriquets.md",
     "General Knowledge/04-India_Geography/07 -- Important Passes of india.md",
     "General Knowledge/04-India_Geography/capsuls/roadmap.md",
     "General Knowledge/04-India_Geography/LDC Exam – Geography Questions (Categorized).md",
@@ -258,16 +270,7 @@
     "General Knowledge/04-India_Geography/vault 2/01 Mizoram Geography.md",
     "General Knowledge/04-India_Geography/vault 2/00 Geography Index.md",
     "General Knowledge/04-India_Geography/store/LDC Geography Vault 4/10 Repeated Topics.md",
-    "General Knowledge/04-India_Geography/vault 2/11 Verify Checklist.md",
-    "General Knowledge/04-India_Geography/vault 2/10 Repeated Topics.md",
-    "General Knowledge/04-India_Geography/vault 2/09 Environment, Forests and Biodiversity.md",
-    "General Knowledge/04-India_Geography/vault 2/08 World Geography.md",
-    "General Knowledge/04-India_Geography/vault 2/06 India Soils, Agriculture and Resources.md",
-    "General Knowledge/04-India_Geography/vault 2/05 India Rivers, Lakes and Straits.md",
-    "General Knowledge/04-India_Geography/vault 2/04 India Mountains, Passes and Landforms.md",
     "General Knowledge/04-India_Geography/vault 2",
-    "General Knowledge/04-India_Geography/store/Geography Vault second editoin/03 — Rivers, Lakes, Waterfalls, Straits & Islands.md",
-    "General Knowledge/04-India_Geography/store/Geography Vault second editoin/02 — Mizoram & North-East Geography.md",
     "General Knowledge/02-Indian_Polity_Constitution/Important Note/Indian constitution Parts.png",
     "General Knowledge/03-Modern_Indian_History/Modern History Vault Second Edition/anki file/modern_india_anki.txt",
     "General Knowledge/03-Modern_Indian_History/Modern History Vault Second Edition/anki file",
@@ -286,7 +289,6 @@
     "General Knowledge/02-Indian_Polity_Constitution/Ncert polity Vault/photo_2026-10-14 11.03.35.jpeg",
     "General Knowledge/02-Indian_Polity_Constitution/Ncert polity Vault/photo_2026-10-14 11.03.34.jpeg",
     "General Knowledge/02-Indian_Polity_Constitution/Ncert polity Vault/photo_2026-10-14 11.03.33.jpeg",
-    "General Knowledge/02-Indian_Polity_Constitution/Ncert polity Vault/photo_2026-10-14 11.03.32.jpeg",
     "General Knowledge/02-Indian_Polity_Constitution/Important Note/indian polity canvas/Fundamental Rights.canvas",
     "Physical geography canvas.canvas",
     "General Knowledge/04-India_Geography/store/gk canvas/State and superlative canvas.canvas",
