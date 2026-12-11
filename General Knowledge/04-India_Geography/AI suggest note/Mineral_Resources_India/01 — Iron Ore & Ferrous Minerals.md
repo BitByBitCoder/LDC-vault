@@ -3,12 +3,12 @@
 [[00 — Mineral Resources Index]]
 
 ## Iron Ore Types
-| Type | Iron content | Note |
-|---|---|---|
+| Type      | Iron content             | Note                                            |
+| --------- | ------------------------ | ----------------------------------------------- |
 | Magnetite | \|\|~70–72%, highest\|\| | \|\|Best quality; Karnataka, Andhra, Kerala\|\| |
-| Haematite | \|\|60–70%\|\| | \|\|Most important commercially\|\| |
-| Limonite | \|\|40–60%\|\| | \|\|Yellow ore\|\| |
-| Siderite | \|\|40–48%\|\| | \|\|Lowest content\|\| |
+| Haematite | \|\|60–70%\|\|           | \|\|Most important commercially\|\|             |
+| Limonite  | \|\|40–60%\|\|           | \|\|Yellow ore\|\|                              |
+| Siderite  | \|\|40–48%\|\|           | \|\|Lowest content\|\|                          |
 
 ## Q&A
 | Question | Answer |
