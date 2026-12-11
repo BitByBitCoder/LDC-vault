@@ -20,12 +20,12 @@
 | 2022–     | \|\|Mallikarjun Kharge (won over Shashi Tharoor)\|\|             |
 
 ## Splits & Offshoots
-| Event | Answer |
-|---|---|
+| Event      | Answer                                                |
+| ---------- | ----------------------------------------------------- |
 | 1969 split | \|\|Congress (O) Syndicate vs Congress (R) Indira\|\| |
-| 1978 | \|\|Congress (I) formed by Indira Gandhi\|\| |
-| 1998 | \|\|Trinamool Congress (Mamata Banerjee)\|\| |
-| 1999 | \|\|NCP (Sharad Pawar, P.A. Sangma, Tariq Anwar)\|\| |
+| 1978       | \|\|Congress (I) formed by Indira Gandhi\|\|          |
+| 1998       | \|\|Trinamool Congress (Mamata Banerjee)\|\|          |
+| 1999       | \|\|NCP (Sharad Pawar, P.A. Sangma, Tariq Anwar)\|\|  |
 
 > [!warning] Exam Trap ⚠️
 > - **Sonia Gandhi** = longest-serving president (1998–2017).
