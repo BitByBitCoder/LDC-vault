@@ -20,45 +20,45 @@
 
 ## INC Presidents — Key Names
 
-| President | Year | Key Fact |
-|-----------|------|---------|
-| **W.C. Bannerjee** | 1885 | First President |
-| **Dadabhai Naoroji** | 1886 | Drain of Wealth theory |
-| **Bal Gangadhar Tilak** | — | Extremist leader — "Swaraj is my birthright" |
-| **Gopal Krishna Gokhale** | — | Moderate leader — Gandhi's political mentor |
-| **Annie Besant** | 1917 | First woman president of INC |
-| **C.R. Das** | — | Swaraj Party |
-| **Jawaharlal Nehru** | 1929 | Lahore session — Purna Swaraj |
-| **Subhas Chandra Bose** | 1938, 1939 | Resigned after conflict with Gandhi |
+| President                 | Year       | Key Fact                                     |
+| ------------------------- | ---------- | -------------------------------------------- |
+| **W.C. Bannerjee**        | 1885       | First President                              |
+| **Dadabhai Naoroji**      | 1886       | Drain of Wealth theory                       |
+| **Bal Gangadhar Tilak**   | —          | Extremist leader — "Swaraj is my birthright" |
+| **Gopal Krishna Gokhale** | —          | Moderate leader — Gandhi's political mentor  |
+| **Annie Besant**          | 1917       | First woman president of INC                 |
+| **C.R. Das**              | —          | Swaraj Party                                 |
+| **Jawaharlal Nehru**      | 1929       | Lahore session — Purna Swaraj                |
+| **Subhas Chandra Bose**   | 1938, 1939 | Resigned after conflict with Gandhi          |
 
 ---
 
 ## Moderates vs Extremists
 
-| Moderates | Extremists |
-|-----------|-----------|
-| Gokhale, Dadabhai Naoroji | Tilak, Lajpat Rai, Bipin Chandra Pal |
-| Petition and prayer | Aggressive nationalism |
-| Believed in British goodwill | Did not trust British |
-| "Lal-Bal-Pal" = Extremists | — |
+| Moderates                    | Extremists                           |
+| ---------------------------- | ------------------------------------ |
+| Gokhale, Dadabhai Naoroji    | Tilak, Lajpat Rai, Bipin Chandra Pal |
+| Petition and prayer          | Aggressive nationalism               |
+| Believed in British goodwill | Did not trust British                |
+| "Lal-Bal-Pal" = Extremists   | —                                    |
 
 ---
 
 ## Important Organisations & Founders
 
-| Organisation | Founder | Year |
-|-------------|---------|------|
-| Indian National Congress | **A.O. Hume** | 1885 |
-| Servants of India Society | **Gopal Krishna Gokhale** | 1905 |
-| Home Rule League | **Bal Gangadhar Tilak** | 1916 |
-| Home Rule League | **Annie Besant** | 1916 |
-| Theosophical Society | **H.P. Blavatsky + H.S. Olcott** | 1875 |
-| Arya Samaj | **Swami Dayananda Saraswati** | 1875 |
-| Brahmo Samaj | **Raja Ram Mohan Roy** | 1828 |
-| Ramakrishna Mission | **Swami Vivekananda** | 1897 |
-| Aligarh Movement | **Sir Syed Ahmed Khan** | — |
-| INA (Indian National Army) | **Subhas Chandra Bose** | 1943 Singapore |
-| Azad Hind Fauj | **Subhas Chandra Bose** | — |
+| Organisation               | Founder                          | Year           |
+| -------------------------- | -------------------------------- | -------------- |
+| Indian National Congress   | **A.O. Hume**                    | 1885           |
+| Servants of India Society  | **Gopal Krishna Gokhale**        | 1905           |
+| Home Rule League           | **Bal Gangadhar Tilak**          | 1916           |
+| Home Rule League           | **Annie Besant**                 | 1916           |
+| Theosophical Society       | **H.P. Blavatsky + H.S. Olcott** | 1875           |
+| Arya Samaj                 | **Swami Dayananda Saraswati**    | 1875           |
+| Brahmo Samaj               | **Raja Ram Mohan Roy**           | 1828           |
+| Ramakrishna Mission        | **Swami Vivekananda**            | 1897           |
+| Aligarh Movement           | **Sir Syed Ahmed Khan**          | —              |
+| INA (Indian National Army) | **Subhas Chandra Bose**          | 1943 Singapore |
+| Azad Hind Fauj             | **Subhas Chandra Bose**          | —              |
 
 ---
 
