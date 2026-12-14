@@ -12,16 +12,16 @@ priority: 🔴 HIGH
 
 ## Core formulas
 
-| Concept | Formula | Quick example / shortcut |
-|---|---|---|
-| Rectangle | A = l·b ; P = 2(l+b) |  |
-| Triangle / Rhombus | ½·b·h ; ½·d₁·d₂ |  |
-| Circle | πr² ; 2πr | Use 22/7 when r is a multiple of 7 |
-| Cuboid TSA | 2(lb + bh + hl) | 20×15×10 → 1300 |
-| Four walls | 2h(l + b) | **No** floor / ceiling |
-| Longest rod / diagonal | √(l² + b² + h²) | 12,6,4 → 14 |
-| Square diagonal | side × √2 | d² = 2 × area |
-| Cone | CSA = πrl ; TSA = πr(l + r) | l² = r² + h² |
+| Concept                | Formula                     | Quick example / shortcut           |
+| ---------------------- | --------------------------- | ---------------------------------- |
+| Rectangle              | A = l·b ; P = 2(l+b)        |                                    |
+| Triangle / Rhombus     | ½·b·h ; ½·d₁·d₂             |                                    |
+| Circle                 | πr² ; 2πr                   | Use 22/7 when r is a multiple of 7 |
+| Cuboid TSA             | 2(lb + bh + hl)             | 20×15×10 → 1300                    |
+| Four walls             | 2h(l + b)                   | **No** floor / ceiling             |
+| Longest rod / diagonal | √(l² + b² + h²)             | 12,6,4 → 14                        |
+| Square diagonal        | side × √2                   | d² = 2 × area                      |
+| Cone                   | CSA = πrl ; TSA = πr(l + r) | l² = r² + h²                       |
 
 ## Visual
 
