@@ -58,7 +58,7 @@ Cover the last two columns, solve, then reveal. Sorted easy → hard (block lear
 | 14  | Add 1875 + ? to be divisible by 29?                                    | ⭐⭐         | \|\|10\|\|       | \|\|1885 = 29 × 65\|\|             |
 | 15  | Digit sum 9, digit difference 5. Number?                               | ⭐⭐         | \|\|72 or 27\|\| | \|\|7+2, 7−2\|\|                   |
 | 16  | How many factors does 72 have?                                         | ⭐⭐         | \|\|12\|\|       | \|\|(3+1)(2+1)\|\|                 |
-| 17  | Sum of squares of three consecutive numbers = 434. Their sum?          | ⭐⭐         | \|\|36\|\|       | \|\|11, 12, 13\|\|                 |
+| 17  | Sum of squares of three consecutive numbers = 434. Their sum?[[ans]]   | ⭐⭐         | \|\|36\|\|       | \|\|11, 12, 13\|\|                 |
 | 18  | Add what to 1290 to get a perfect square?                              | ⭐⭐         | \|\|6\|\|        | \|\|36² = 1296\|\|                 |
 | 19  | Add what to 8200 to get a perfect square?                              | ⭐⭐         | \|\|81\|\|       | \|\|91² = 8281\|\|                 |
 | 20  | Least number to divide 2925 by to get a perfect square?                | ⭐⭐         | \|\|13\|\|       | \|\|Unpaired prime\|\|             |
