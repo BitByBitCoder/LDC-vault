@@ -43,12 +43,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Maths Vault/squares.md",
+                "file": "Maths Vault/squares primes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "squares"
+              "title": "squares primes"
             }
           },
           {
@@ -239,10 +239,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a0232c762afd387a",
+  "active": "fae9520d72428e28",
   "lastOpenFiles": [
     "Maths Vault/08 Number System HCF LCM and Squares.md",
-    "Maths Vault/squares.md",
+    "Maths Vault/squares primes.md",
     "Maths Vault/00 Maths Vault Index.md",
     "Maths Vault/20 Index and Tracker Updates.md",
     "Maths Vault/19 Nov-Dec 2026 Gap Patch.md",
