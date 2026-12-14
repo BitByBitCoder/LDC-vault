@@ -60,58 +60,102 @@
 - Divisible by 11: Difference between alternating digit sums is 0 or a multiple of 11.
     
 
+
+## **Divisibility rules (1–12)**
+
+|Number|Divisibility rule|Example|
+|---|---|---|
+|**1**|Every whole number is divisible by 1.|25 ÷ 1|
+|**2**|Last digit is 0, 2, 4, 6 or 8.|128 ✓|
+|**3**|Sum of digits is divisible by 3.|123 → 1+2+3=6 ✓|
+|**4**|Last two digits are divisible by 4.|1316 → 16 ✓|
+|**5**|Last digit is 0 or 5.|125 ✓|
+|**6**|Divisible by both 2 and 3.|126 ✓|
+|**7**|Double the last digit and subtract from the remaining number; repeat if needed.|203 → 20−6=14 ✓|
+|**8**|Last three digits are divisible by 8.|1232 → 232 ✓|
+|**9**|Sum of digits is divisible by 9.|729 → 7+2+9=18 ✓|
+|**10**|Last digit is 0.|450 ✓|
+|**11**|Difference between alternating digit sums is 0 or a multiple of 11.|121 → (1+1)−2=0 ✓|
+|**12**|Divisible by both 3 and 4.|144 ✓|
+
+## **Important rules to memorise first**
+
+High priority
+
+- 2 → Last digit even.
+    
+- 3 → Sum of digits divisible by 3.
+    
+- 4 → Last two digits divisible by 4.
+    
+- 5 → Ends in 0 or 5.
+    
+- 6 → Divisible by 2 and 3.
+    
+- 8 → Last three digits divisible by 8.
+    
+- 9 → Sum of digits divisible by 9.
+    
+- 11 → Alternating digit sum rule.
+    
+
+## **Divisibility by 7 example**
+
+Check whether 203 is divisible by 7.
+
+1. Last digit = 3.
+    
+2. Double it = 6.
+    
+3. Remaining number = 20.
+    
+4. Subtract: 20 − 6 = 14.
+    
+5. 14 is divisible by 7.
+    
+
+Therefore, 203 is divisible by 7.
+
 ## **Test yourself**
 
-**Prime number quiz**
+**LDC divisibility quiz**
 
 0/5
 
-**1****.** **Which is the only even prime number?**
-
-2
-
-4
-
-6
-
-8
-
-**2****.** **Is 91 a prime number?**
+**1****.** **Is 345 divisible by 3?**
 
 Yes
 
 No
 
-**3****.** **Which is a prime number?**
+**2****.** **Is 728 divisible by 8?**
 
-51
+Yes
 
-57
+No
 
-59
+**3****.** **Is 1331 divisible by 11?**
 
-63
+Yes
 
-**4****.** **What is the smallest prime number?**
+No
 
-0
+**4****.** **Which number is divisible by 9?**
 
-1
+124
 
-2
+234
 
-3
+352
 
-**5****.** **Which number is NOT prime?**
+451
 
-17
+**5****.** **Is 246 divisible by 6?**
 
-23
+Yes
 
-29
-
-33
+No
 
 Submit answers
 
-**My recommendation:** Memorise primes up to 100 perfectly before moving to 200. You don't need to memorise every prime up to 1,000; learn how to test whether a number is prime.
+**My recommendation:** Master divisibility rules 2, 3, 4, 5, 6, 8, 9 and 11 first. These are especially useful for your number-system questions.
