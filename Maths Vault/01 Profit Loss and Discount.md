@@ -12,15 +12,15 @@ priority: 🔴 HIGH
 
 ## Core formulas
 
-| Concept | Formula | Quick example / shortcut |
-|---|---|---|
-| Profit % | (SP − CP) / CP × 100 | Always on **CP** |
-| Discount % | (MP − SP) / MP × 100 | Always on **MP** |
-| SP from CP | CP × (100 ± P%) / 100 | Multiplier: +20% → ×1.2 |
-| Successive discounts a, b | a + b − ab/100 | 20% & 10% → 28%, not 30% |
-| Same SP, one +x% one −x% | Loss = x²/100 % | 10% → 1% loss |
-| False weight | Gain % = error / (true weight − error) × 100 | 1000 g vs 800 g → 200/800 = 25% |
-| Marked above CP by m%, discount d% | Profit % = (100+m)(100−d)/100 − 100 | Use multipliers |
+| Concept                            | Formula                                      | Quick example / shortcut        |
+| ---------------------------------- | -------------------------------------------- | ------------------------------- |
+| Profit %                           | (SP − CP) / CP × 100                         | Always on **CP**                |
+| Discount %                         | (MP − SP) / MP × 100                         | Always on **MP**                |
+| SP from CP                         | CP × (100 ± P%) / 100                        | Multiplier: +20% → ×1.2         |
+| Successive discounts a, b          | a + b − ab/100                               | 20% & 10% → 28%, not 30%        |
+| Same SP, one +x% one −x%           | Loss = x²/100 %                              | 10% → 1% loss                   |
+| False weight                       | Gain % = error / (true weight − error) × 100 | 1000 g vs 800 g → 200/800 = 25% |
+| Marked above CP by m%, discount d% | Profit % = (100+m)(100−d)/100 − 100          | Use multipliers                 |
 
 ## Visual
 
