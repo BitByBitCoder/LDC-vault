@@ -76,3 +76,12 @@ Cover the last two columns, solve, then reveal. Sorted easy → hard (block lear
 
 ---
 ← [[08 Number System HCF LCM and Squares]]  |  [[10 Simplification Surds and Indices]] →  |  Formulas: [[15 Master Formula Sheet]]  |  Log score: [[16 Accuracy Tracker]]
+
+|Question mentions|Think|
+|---|---|
+|Floor tiles|2D|
+|Carpet|2D|
+|Wall painting|2D|
+|Water capacity|3D|
+|Longest rod in room|3D|
+|Room diagonal|3D|
