@@ -12,14 +12,14 @@ priority: 🟡 MEDIUM
 
 ## Core formulas
 
-| Concept | Formula | Quick example / shortcut |
-|---|---|---|
-| BODMAS | Brackets → Of → Division → Multiplication → Add → Subtract | 'of' binds before ÷ |
-| Surds | a√x ± b√x = (a ± b)√x | √50 = 5√2 |
-| (a+b)² − (a−b)² | 4ab | (√3+√2)² − (√3−√2)² = 4√6 |
-| Indices | aᵐ·aⁿ = aᵐ⁺ⁿ ; aᵐ/aⁿ = aᵐ⁻ⁿ | 2^(1/3)·2^(2/3) = 2 |
-| Nested root | √(k + √(k + …)) = x → x² = k + x | k = 72 → 9 |
-| Terminating decimal | 24/100 → reduce | 0.24 = 6/25 |
+| Concept             | Formula                                                    | Quick example / shortcut  |
+| ------------------- | ---------------------------------------------------------- | ------------------------- |
+| BODMAS              | Brackets → Of → Division → Multiplication → Add → Subtract | 'of' binds before ÷       |
+| Surds               | a√x ± b√x = (a ± b)√x                                      | √50 = 5√2                 |
+| (a+b)² − (a−b)²     | 4ab                                                        | (√3+√2)² − (√3−√2)² = 4√6 |
+| Indices             | aᵐ·aⁿ = aᵐ⁺ⁿ ; aᵐ/aⁿ = aᵐ⁻ⁿ                                | 2^(1/3)·2^(2/3) = 2       |
+| Nested root         | √(k + √(k + …)) = x → x² = k + x                           | k = 72 → 9                |
+| Terminating decimal | 24/100 → reduce                                            | 0.24 = 6/25               |
 
 ## Visual
 
