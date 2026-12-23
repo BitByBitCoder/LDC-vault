@@ -9,11 +9,11 @@ tags: [maths, ldc, index]
 
 ## Priority map
 
-| Tier | Meaning | Rule |
-|---|---|---|
-| 🔴 HIGH | Appears in almost every paper | Close at **90%** before touching MEDIUM |
-| 🟡 MEDIUM | Appears in many papers or is rising (2026) | Close at **85%** |
-| 🟢 LOW | Rare, one-formula questions | Only after all HIGH/MEDIUM are closed |
+| Tier      | Meaning                                    | Rule                                    |
+| --------- | ------------------------------------------ | --------------------------------------- |
+| 🔴 HIGH   | Appears in almost every paper              | Close at **90%** before touching MEDIUM |
+| 🟡 MEDIUM | Appears in many papers or is rising (2026) | Close at **85%**                        |
+| 🟢 LOW    | Rare, one-formula questions                | Only after all HIGH/MEDIUM are closed   |
 
 ## 🔴 HIGH PRIORITY — study first
 
