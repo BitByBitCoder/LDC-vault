@@ -31,12 +31,12 @@ tags: [maths, ldc, index]
 
 ## 🟡 MEDIUM PRIORITY
 
-| Order | Note | ≈Share | Target | Budget | Questions |
-|---|---|---|---|---|---|
-| 10 | [[10 Simplification Surds and Indices]] | ≈6% | 85%+ | 1 day | 29 |
-| 11 | [[11 Ages and Linear Equations]] | ≈4% | 85%+ | 0.5 day | 13 |
-| 12 | [[12 Permutation Combination Probability and Sets]] | ≈2% | 85%+ | 0.5 day | 8 |
-| 13 | [[13 Data Interpretation]] | ≈2% | 85%+ | 0.5 day | 8 |
+| Order | Note                                                | ≈Share | Target | Budget  | Questions |
+| ----- | --------------------------------------------------- | ------ | ------ | ------- | --------- |
+| 10    | [[10 Simplification Surds and Indices]]             | ≈6%    | 85%+   | 1 day   | 29        |
+| 11    | [[11 Ages and Linear Equations]]                    | ≈4%    | 85%+   | 0.5 day | 13        |
+| 12    | [[12 Permutation Combination Probability and Sets]] | ≈2%    | 85%+   | 0.5 day | 8         |
+| 13    | [[13 Data Interpretation]]                          | ≈2%    | 85%+   | 0.5 day | 8         |
 
 ## 🟢 LOW PRIORITY
 
