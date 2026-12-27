@@ -74,3 +74,7 @@ Cover the last two columns, solve, then reveal. Sorted easy → hard (block lear
 
 ---
 ← [[09 Mensuration]]  |  [[11 Ages and Linear Equations]] →  |  Formulas: [[15 Master Formula Sheet]]  |  Log score: [[16 Accuracy Tracker]]
+
+
+
+![](The%207%20Laws%20of%20Indices%20Infographic.png)
