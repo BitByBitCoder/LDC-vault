@@ -29,12 +29,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "General Knowledge/GK_Missing_Topics/09 — High Yield Probable Questions.md",
+                "file": "English/03 — Active & Passive Voice.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "09 — High Yield Probable Questions"
+              "title": "03 — Active & Passive Voice"
             }
           },
           {
@@ -69,7 +72,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -242,11 +245,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a0232c762afd387a",
+  "active": "2f2aadbb92057cad",
   "lastOpenFiles": [
+    "English/02 — Prepositions.md",
+    "English/01 — Tenses.md",
+    "English/📝 English — INDEX.md",
+    "General Knowledge/GK_Missing_Topics/09 — High Yield Probable Questions.md",
+    "Maths Vault/11 Ages and Linear Equations.md",
     "Maths Vault/00 Maths Vault Index.md",
     "Maths Vault/10 Simplification Surds and Indices.md",
-    "Maths Vault/11 Ages and Linear Equations.md",
     "Maths Vault/Maths_Vault_Gap_Notes/17 Data Interpretation Advanced.md",
     "Maths Vault/Maths_Vault_Gap_Notes/20 Index and Tracker Updates.md",
     "Maths Vault/Maths_Vault_Gap_Notes/19 Nov-Dec 2026 Gap Patch.md",
@@ -265,13 +272,9 @@
     "Maths Vault/06 Time Speed and Distance.md",
     "Maths Vault/07 Simple and Compound Interest.md",
     "Maths Vault/13 Data Interpretation.md",
-    "General Knowledge/GK_Missing_Topics/09 — High Yield Probable Questions.md",
     "Daily tracker.md",
     "Maths Vault/20 Index and Tracker Updates.md",
     "Maths Vault/19 Nov-Dec 2026 Gap Patch.md",
-    "Maths Vault/18 Counting and Selection Restricted.md",
-    "Maths Vault/17 Data Interpretation Advanced.md",
-    "Maths Vault/16 Accuracy Tracker.md",
     "Maths Vault/Archive.zip",
     "General Knowledge/04-India_Geography/AI suggest note",
     "General Knowledge/04-India_Geography/AI suggest note/Mineral_Resources_India",
