@@ -43,7 +43,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Maths Vault/00 Maths Vault Index.md",
+                "file": "Maths Vault/10 Simplification Surds and Indices.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -51,7 +51,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00 Maths Vault Index"
+              "title": "10 Simplification Surds and Indices"
             }
           },
           {
@@ -244,9 +244,9 @@
   },
   "active": "a0232c762afd387a",
   "lastOpenFiles": [
-    "Maths Vault/12 Permutation Combination Probability and Sets.md",
     "Maths Vault/00 Maths Vault Index.md",
     "Maths Vault/11 Ages and Linear Equations.md",
+    "Maths Vault/12 Permutation Combination Probability and Sets.md",
     "Maths Vault/10 Simplification Surds and Indices.md",
     "Maths Vault/The 7 Laws of Indices Infographic.png",
     "Maths Vault/squares primes.md",
