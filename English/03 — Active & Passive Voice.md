@@ -42,54 +42,40 @@ Passive voice lives and dies on knowing which form of "be" matches which tense:
 | 3rd    | Plural   | They    | Them   |
 ## Tens  table
 
-| Tense                 | Passive "be" form     |
-| --------------------- | --------------------- |
-| Active                | Passive (V3)          |
-| Simple Present        | Is / am / are         |
-| Simple Past           | Was / were            |
-| Future Tense          | Will / Shall be       |
-| Present Continuous    | Is / am / are + being |
-| Past Continuous       | Was / were + being    |
-| Present Perfect Tense | Been                  |
-| Modal                 | Modal + be            |
+| Tense              | Active (your notes)   | Passive                        |
+| ------------------ | --------------------- | ------------------------------ |
+| Simple Present     | V1 (+s/es)            | is / am / are + V3             |
+| Simple Past        | V2                    | was / were + V3                |
+| Simple Future      | will + V1             | will be + V3                   |
+| Present Continuous | am / is / are + V-ing | am / is / are + being + V3     |
+| Past Continuous    | was / were + V-ing    | was / were + being + V3        |
+| Present Perfect    | has / have + V3       | has / have + been + V3         |
+| Past Perfect       | had + V3              | had + been + V3                |
+| Future Perfect     | will have + V3        | will have + been + V3          |
+| Modal              | modal + be            | The letter **can be written**. |
 ## Interrogative Sentences table
+**There are two types Yes / no type of question and wh - type question
 
-| **Active (Question Word)** | **Passive (Question Word)**                               |
-| -------------------------- | --------------------------------------------------------- |
-| Do/Does                    | Is/Am/Are                                                 |
-| Did                        | Was/Were                                                  |
-| Has / Have                 | Has / Have                                                |
-| Had                        | Had                                                       |
-| Modal Verb                 | Modal Verb                                                |
-| Is/Am/Are                  | Is/Am/Are<br><br>  <br>  <br><br>Depending on the subject |
+| **Active (Question Word)** | **Passive (Question Word)**               |
+| -------------------------- | ----------------------------------------- |
+| Do/Does                    | Is/Am/Are                                 |
+| Did                        | Was/Were                                  |
+| Has / Have                 | Has / Have                                |
+| Had                        | Had                                       |
+| Modal Verb                 | Modal Verb                                |
+| Is/Am/Are                  | Is/Am/Are<br><br>Depending on the subject |
+**B. WH-Questions**
 
-## 3. Imperative Sentences
-An interrogative sentence asks a question and ends with a question mark (?).
-
-|Order|With Object|Without Object|
-|---|---|---|
-|Active|V1 + Object|V1|
-|Passive - 1|Let + Object + be + V3|You are ordered to + V1|
-|Passive - 2|You are ordered to + V1|—|
-|Example (Active)|Close the door.|Stop talking.|
-|Example (Passive)|Let the door be closed.|You are ordered to stop talking.|
-|Negative (Active)|Do not touch the painting.|—|
-|Negative (Passive)|Let the painting not be touched.|—|
-
-### B. WH-Questions
-
-WH words include:
-
-|WH Word|Meaning|
-|---|---|
-|What|Thing|
-|Why|Reason|
-|When|Time|
-|Where|Place|
-|Who|Person|
-|Whom|Person (object)|
-|Which|Choice|
-|How|Manner|
+| WH Word | Meaning         |
+| ------- | --------------- |
+| What    | Thing           |
+| Why     | Reason          |
+| When    | Time            |
+| Where   | Place           |
+| Who     | Person          |
+| Whom    | Person (object) |
+| Which   | Choice          |
+| How     | Manner          |
 
 **Rule:** Keep the WH word at the beginning and change the remaining sentence into passive structure.
 
@@ -107,6 +93,20 @@ Examples:
     
 - Passive: What is being done by you?
     
+
+## 3. Imperative Sentences
+An interrogative sentence asks a question and ends with a question mark (?).
+
+|Order|With Object|Without Object|
+|---|---|---|
+|Active|V1 + Object|V1|
+|Passive - 1|Let + Object + be + V3|You are ordered to + V1|
+|Passive - 2|You are ordered to + V1|—|
+|Example (Active)|Close the door.|Stop talking.|
+|Example (Passive)|Let the door be closed.|You are ordered to stop talking.|
+|Negative (Active)|Do not touch the painting.|—|
+|Negative (Passive)|Let the painting not be touched.|—|
+
 
 ### C. WHO and WHOM Exception
 
@@ -193,7 +193,15 @@ Passive: None likes him. / Nobody likes him.
 
 ---
 
+**V3 means the third form of a verb, called the past participle.**
 
+|V1 (base)|V2 (past)|V3 (past participle)|
+|---|---|---|
+|write|wrote|**written**|
+|eat|ate|**eaten**|
+|go|went|**gone**|
+|play|played|**played**|
+|cut|cut|**cut**|
 
 ## When "by" is omitted
 When the agent is unknown, unimportant, or obvious:
