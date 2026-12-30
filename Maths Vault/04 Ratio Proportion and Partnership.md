@@ -78,10 +78,10 @@ Cover the last two columns, solve, then reveal. Sorted easy → hard (block lear
 
 ## **Remember these keywords**
 
-|Question wording|What to write|
-|---|---|
-|A exceeds B|A − B|
-|B exceeds A|B − A|
-|Difference between A and B|Bigger − Smaller|
-|A is less than B|B − A|
-|Difference of squares|Bigger² − Smaller²|
+| Question wording           | What to write      |
+| -------------------------- | ------------------ |
+| A exceeds B                | A − B              |
+| B exceeds A                | B − A              |
+| Difference between A and B | Bigger − Smaller   |
+| A is less than B           | B − A              |
+| Difference of squares      | Bigger² − Smaller² |
