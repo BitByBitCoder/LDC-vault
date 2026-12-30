@@ -75,3 +75,13 @@ Cover the last two columns, solve, then reveal. Sorted easy → hard (block lear
 
 ---
 ← [[03 Averages]]  |  [[05 Time and Work and Pipes]] →  |  Formulas: [[15 Master Formula Sheet]]  |  Log score: [[16 Accuracy Tracker]]
+
+## **Remember these keywords**
+
+|Question wording|What to write|
+|---|---|
+|A exceeds B|A − B|
+|B exceeds A|B − A|
+|Difference between A and B|Bigger − Smaller|
+|A is less than B|B − A|
+|Difference of squares|Bigger² − Smaller²|
