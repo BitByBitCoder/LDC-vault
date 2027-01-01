@@ -10,20 +10,20 @@ Here is your table divided into **High**, **Medium**, and **Low** priority for *
 
 ### High Priority (Must-Know — Asked Most Often)
 
-|City|Organisations|
-|---|---|
-|\|Geneva\||★ WHO, ★ WTO, ILO, ICRC (Red Cross)|
-|\|New York\||UN, UNICEF|
-|\|Paris\||UNESCO|
-|\|Washington, D.C.\||IMF, World Bank|
-|\|The Hague\||ICJ (International Court of Justice)|
-|\|Brussels\||NATO|
-|\|Jakarta\||ASEAN|
-|\|Kathmandu\||SAARC|
-|\|Dhaka\||BIMSTEC|
-|\|Manila\||Asian Development Bank|
-|\|Gurugram, India\||International Solar Alliance|
-|\|Nairobi\||UNEP|
+| City                 | Organisations                        |
+| -------------------- | ------------------------------------ |
+| \|Geneva\|           | ★ WHO, ★ WTO, ILO, ICRC (Red Cross)  |
+| \|New York\|         | UN, UNICEF                           |
+| \|Paris\|            | UNESCO                               |
+| \|Washington, D.C.\| | IMF, World Bank                      |
+| \|The Hague\|        | ICJ (International Court of Justice) |
+| \|Brussels\|         | NATO                                 |
+| \|Jakarta\|          | ASEAN                                |
+| \|Kathmandu\|        | SAARC                                |
+| \|Dhaka\|            | BIMSTEC                              |
+| \|Manila\|           | Asian Development Bank               |
+| \|Gurugram, India\|  | International Solar Alliance         |
+| \|Nairobi\|          | UNEP                                 |
 
 ### Medium Priority (Frequently Asked in Static GK & Current Affairs)
 
