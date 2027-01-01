@@ -6,29 +6,48 @@
 
 ## Headquarters
 
-| City                 | Organisations                                                       |
-| -------------------- | ------------------------------------------------------------------- |
-| \|Geneva\|           | ★ WHO, ★ WTO, ILO, ICRC (Red Cross), World Economic Forum (Cologny) |
-| \|New York\|         | UN, UNICEF                                                          |
-| \|Paris\|            | UNESCO, OECD                                                        |
-| \|Vienna\|           | OPEC, IAEA                                                          |
-| \|Washington, D.C.\| | IMF, World Bank                                                     |
-| \|The Hague\|        | ICJ, ICC (court)                                                    |
-| \|Rome\|             | FAO                                                                 |
-| \|Brussels\|         | NATO                                                                |
-| \|Lyon\|             | Interpol                                                            |
-| \|London\|           | Amnesty International                                               |
-| \|Lausanne\|         | IOC                                                                 |
-| \|Zurich\|           | FIFA                                                                |
-| \|Jakarta\|          | ASEAN                                                               |
-| \|Kathmandu\|        | SAARC                                                               |
-| \|Dhaka\|            | BIMSTEC                                                             |
-| \|Manila\|           | Asian Development Bank                                              |
-| \|Beijing\|          | AIIB                                                                |
-| \|Shanghai\|         | New Development Bank (BRICS)                                        |
-| \|Gurugram, India\|  | International Solar Alliance                                        |
-| \|Dubai\|            | ICC (cricket)                                                       |
-| \|Nairobi\|          | UNEP                                                                |
+Here is your table divided into **High**, **Medium**, and **Low** priority for **SSC CHSL, MPSC, MSSSB, LDC, and UDC** exams, keeping the Obsidian `||cloze||` formatting on the cities so you can copy it straight into your notes.
+
+### High Priority (Must-Know — Asked Most Often)
+
+|City|Organisations|
+|---|---|
+|\|Geneva\||★ WHO, ★ WTO, ILO, ICRC (Red Cross)|
+|\|New York\||UN, UNICEF|
+|\|Paris\||UNESCO|
+|\|Washington, D.C.\||IMF, World Bank|
+|\|The Hague\||ICJ (International Court of Justice)|
+|\|Brussels\||NATO|
+|\|Jakarta\||ASEAN|
+|\|Kathmandu\||SAARC|
+|\|Dhaka\||BIMSTEC|
+|\|Manila\||Asian Development Bank|
+|\|Gurugram, India\||International Solar Alliance|
+|\|Nairobi\||UNEP|
+
+### Medium Priority (Frequently Asked in Static GK & Current Affairs)
+
+|City|Organisations|
+|---|---|
+|\|Vienna\||OPEC, IAEA|
+|\|Paris\||OECD|
+|\|Rome\||FAO|
+|\|The Hague\||ICC (International Criminal Court)|
+|\|Lyon\||Interpol|
+|\|Beijing\||AIIB|
+|\|Shanghai\||New Development Bank (BRICS)|
+|\|Dubai\||ICC (cricket)|
+
+### Low Priority (Good to Know, Less Frequent)
+
+|City|Organisations|
+|---|---|
+|\|Cologny (Geneva)\||World Economic Forum|
+|\|London\||Amnesty International|
+|\|Lausanne\||IOC|
+|\|Zurich\||FIFA|
+
+If you're short on revision time, lock down **High** first (especially **Geneva**, **Washington, D.C.**, and the India/Asia bodies like **Gurugram, Kathmandu, Jakarta, Dhaka, and Manila**), then do quick recall passes on **Medium**.
 ## Founding years and members
 
 | Question | Answer |
