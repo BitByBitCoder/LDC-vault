@@ -6,36 +6,36 @@
 
 ## Headquarters
 
-| Question | Answer |
-|---|---|
-| ★ Headquarters of WHO | \|\|Geneva\|\| |
-| ★ Headquarters of WTO | \|\|Geneva\|\| |
-| UN headquarters | \|\|New York\|\| |
-| UNESCO headquarters | \|\|Paris\|\| |
-| UNICEF headquarters | \|\|New York\|\| |
-| IMF and World Bank headquarters | \|\|Washington, D.C.\|\| |
-| ILO headquarters | \|\|Geneva\|\| |
-| FAO headquarters | \|\|Rome\|\| |
-| NATO headquarters | \|\|Brussels\|\| |
-| ASEAN secretariat | \|\|Jakarta\|\| |
-| SAARC secretariat | \|\|Kathmandu\|\| |
-| BIMSTEC secretariat | \|\|Dhaka\|\| |
-| OPEC headquarters | \|\|Vienna\|\| |
-| IAEA headquarters | \|\|Vienna\|\| |
-| UNEP headquarters | \|\|Nairobi\|\| |
-| ICJ and ICC (court) seat | \|\|The Hague\|\| |
-| Interpol headquarters | \|\|Lyon\|\| |
-| Amnesty International headquarters | \|\|London\|\| |
-| International Red Cross (ICRC) | \|\|Geneva\|\| |
-| World Economic Forum | \|\|Geneva (Cologny)\|\| |
-| OECD headquarters | \|\|Paris\|\| |
-| Asian Development Bank | \|\|Manila\|\| |
-| AIIB headquarters | \|\|Beijing\|\| |
-| New Development Bank (BRICS) | \|\|Shanghai\|\| |
-| International Solar Alliance | \|\|Gurugram, India\|\| |
-| ICC (cricket) headquarters | \|\|Dubai\|\| |
-| IOC headquarters | \|\|Lausanne\|\| |
-| FIFA headquarters | \|\|Zurich\|\| |
+| Question                           | Answer                   |
+| ---------------------------------- | ------------------------ |
+| ★ Headquarters of WHO              | \|\|Geneva\|\|           |
+| ★ Headquarters of WTO              | \|\|Geneva\|\|           |
+| UN headquarters                    | \|\|New York\|\|         |
+| UNESCO headquarters                | \|\|Paris\|\|            |
+| UNICEF headquarters                | \|\|New York\|\|         |
+| IMF and World Bank headquarters    | \|\|Washington, D.C.\|\| |
+| ILO headquarters                   | \|\|Geneva\|\|           |
+| FAO headquarters                   | \|\|Rome\|\|             |
+| NATO headquarters                  | \|\|Brussels\|\|         |
+| ASEAN secretariat                  | \|\|Jakarta\|\|          |
+| SAARC secretariat                  | \|\|Kathmandu\|\|        |
+| BIMSTEC secretariat                | \|\|Dhaka\|\|            |
+| OPEC headquarters                  | \|\|Vienna\|\|           |
+| IAEA headquarters                  | \|\|Vienna\|\|           |
+| UNEP headquarters                  | \|\|Nairobi\|\|          |
+| ICJ and ICC (court) seat           | \|\|The Hague\|\|        |
+| Interpol headquarters              | \|\|Lyon\|\|             |
+| Amnesty International headquarters | \|\|London\|\|           |
+| International Red Cross (ICRC)     | \|\|Geneva\|\|           |
+| World Economic Forum               | \|\|Geneva (Cologny)\|\| |
+| OECD headquarters                  | \|\|Paris\|\|            |
+| Asian Development Bank             | \|\|Manila\|\|           |
+| AIIB headquarters                  | \|\|Beijing\|\|          |
+| New Development Bank (BRICS)       | \|\|Shanghai\|\|         |
+| International Solar Alliance       | \|\|Gurugram, India\|\|  |
+| ICC (cricket) headquarters         | \|\|Dubai\|\|            |
+| IOC headquarters                   | \|\|Lausanne\|\|         |
+| FIFA headquarters                  | \|\|Zurich\|\|           |
 
 ## Founding years and members
 
