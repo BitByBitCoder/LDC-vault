@@ -6,39 +6,46 @@
 
 ## Headquarters
 
-Here is your table divided into **High**, **Medium**, and **Low** priority for **SSC CHSL, MPSC, MSSSB, LDC, and UDC** exams, keeping the Obsidian `||cloze||` formatting on the cities so you can copy it straight into your notes.
+### High Priority
 
-### High Priority (Must-Know — Asked Most Often)
+| City                 | Organisations                                    |
+| -------------------- | ------------------------------------------------ |
+| \|Geneva\|           | WHO,  WTO, ILO, ICRC (Red Cross), WMO, WIPO      |
+| \|New York\|         | UN, UNICEF                                       |
+| \|Paris\|            | UNESCO                                           |
+| \|Washington, D.C.\| | IMF, World Bank                                  |
+| \|The Hague\|        | ICJ (International Court of Justice)             |
+| \|London\|           | IMO (International Maritime Organization)        |
+| \|Montreal\|         | ICAO (International Civil Aviation Organization) |
+| \|Madrid\|           | UN Tourism (formerly UNWTO)                      |
+| \|Rome\|             | FAO, WFP, IFAD                                   |
+| \|Bern\|             | UPU (Universal Postal Union)                     |
+| \|Brussels\|         | NATO                                             |
+| \|Jakarta\|          | ASEAN                                            |
+| \|Kathmandu\|        | SAARC                                            |
+| \|Dhaka\|            | BIMSTEC                                          |
+| \|Manila\|           | Asian Development Bank                           |
+| \|Gurugram, India\|  | International Solar Alliance                     |
+| \|Nairobi\|          | UNEP                                             |
 
-| City                 | Organisations                        |
-| -------------------- | ------------------------------------ |
-| \|Geneva\|           | ★ WHO, ★ WTO, ILO, ICRC (Red Cross)  |
-| \|New York\|         | UN, UNICEF                           |
-| \|Paris\|            | UNESCO                               |
-| \|Washington, D.C.\| | IMF, World Bank                      |
-| \|The Hague\|        | ICJ (International Court of Justice) |
-| \|Brussels\|         | NATO                                 |
-| \|Jakarta\|          | ASEAN                                |
-| \|Kathmandu\|        | SAARC                                |
-| \|Dhaka\|            | BIMSTEC                              |
-| \|Manila\|           | Asian Development Bank               |
-| \|Gurugram, India\|  | International Solar Alliance         |
-| \|Nairobi\|          | UNEP                                 |
+### Medium Priority
 
-### Medium Priority (Frequently Asked in Static GK & Current Affairs)
+|City|Organisations|
+|---|---|
+|\|Geneva\||ISO (International Organization for Standardization)|
+|\|Vienna\||OPEC, IAEA, UNIDO|
+|\|Paris\||OECD|
+|\|The Hague\||ICC (International Criminal Court)|
+|\|London\||Commonwealth of Nations|
+|\|Lyon\||Interpol|
+|\|Beijing\||AIIB|
+|\|Shanghai\||New Development Bank (BRICS)|
+|\|Dubai\||ICC (cricket)|
+|\|Montevideo\||Mercosur|
+|\|Addis Ababa\||African Union (AU)|
+|\|Riyadh\||GCC (Gulf Cooperation Council)|
 
-| City          | Organisations                      |
-| ------------- | ---------------------------------- |
-| \|Vienna\|    | OPEC, IAEA                         |
-| \|Paris\|     | OECD                               |
-| \|Rome\|      | FAO                                |
-| \|The Hague\| | ICC (International Criminal Court) |
-| \|Lyon\|      | Interpol                           |
-| \|Beijing\|   | AIIB                               |
-| \|Shanghai\|  | New Development Bank (BRICS)       |
-| \|Dubai\|     | ICC (cricket)                      |
-
-### Low Priority (Good to Know, Less Frequent)
+### Low Priority
 
 |City|Organisations|
 |---|---|
@@ -46,8 +53,6 @@ Here is your table divided into **High**, **Medium**, and **Low** priority for *
 |\|London\||Amnesty International|
 |\|Lausanne\||IOC|
 |\|Zurich\||FIFA|
-
-If you're short on revision time, lock down **High** first (especially **Geneva**, **Washington, D.C.**, and the India/Asia bodies like **Gurugram, Kathmandu, Jakarta, Dhaka, and Manila**), then do quick recall passes on **Medium**.
 ## Founding years and members
 
 | Question | Answer |
