@@ -27,16 +27,16 @@ Here is your table divided into **High**, **Medium**, and **Low** priority for *
 
 ### Medium Priority (Frequently Asked in Static GK & Current Affairs)
 
-|City|Organisations|
-|---|---|
-|\|Vienna\||OPEC, IAEA|
-|\|Paris\||OECD|
-|\|Rome\||FAO|
-|\|The Hague\||ICC (International Criminal Court)|
-|\|Lyon\||Interpol|
-|\|Beijing\||AIIB|
-|\|Shanghai\||New Development Bank (BRICS)|
-|\|Dubai\||ICC (cricket)|
+| City          | Organisations                      |
+| ------------- | ---------------------------------- |
+| \|Vienna\|    | OPEC, IAEA                         |
+| \|Paris\|     | OECD                               |
+| \|Rome\|      | FAO                                |
+| \|The Hague\| | ICC (International Criminal Court) |
+| \|Lyon\|      | Interpol                           |
+| \|Beijing\|   | AIIB                               |
+| \|Shanghai\|  | New Development Bank (BRICS)       |
+| \|Dubai\|     | ICC (cricket)                      |
 
 ### Low Priority (Good to Know, Less Frequent)
 
